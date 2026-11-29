@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "solved": 12,
+    "solved": 13,
     "easy": 3,
     "medium": 6,
-    "hard": 3,
+    "hard": 4,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
         "difficulty": "medium",
@@ -83,6 +83,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "3947-maximum-number-of-items-from-sale-ii.cpp": "synced",
+        "README.md": "synced"
+      },
+      "2076-process-restricted-friend-requests": {
+        "difficulty": "hard",
+        "platformDifficulty": "Hard",
+        "language": "C++",
+        "2076-process-restricted-friend-requests.cpp": "synced",
         "README.md": "synced"
       }
     }
