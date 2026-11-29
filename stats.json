@@ -244,7 +244,7 @@
     }
   },
   "codeforces": {
-    "solved": 29,
+    "solved": 30,
     "easy": 0,
     "medium": 0,
     "hard": 10,
@@ -450,6 +450,13 @@
         "platformDifficulty": "2100",
         "language": "C++",
         "208E-blood-cousins.cpp": "synced",
+        "README.md": "synced"
+      },
+      "220B-little-elephant-and-array": {
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
+        "language": "C++",
+        "220B-little-elephant-and-array.cpp": "synced",
         "README.md": "synced"
       }
     }
