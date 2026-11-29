@@ -244,10 +244,10 @@
     }
   },
   "codeforces": {
-    "solved": 30,
+    "solved": 31,
     "easy": 0,
     "medium": 0,
-    "hard": 10,
+    "hard": 11,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -457,6 +457,13 @@
         "platformDifficulty": "Unrated",
         "language": "C++",
         "220B-little-elephant-and-array.cpp": "synced",
+        "README.md": "synced"
+      },
+      "466E-information-graph": {
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
+        "language": "C++",
+        "466E-information-graph.cpp": "synced",
         "README.md": "synced"
       }
     }
