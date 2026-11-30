@@ -4,137 +4,114 @@ using namespace std;
 
 #define FAST ios::sync_with_stdio(false); cin.tie(nullptr);
 
-const int N = 100005;
-const int LOG = 20;
+const int MAX = 1000005;
 
-int n, m;
-int tin[N], tout[N], timer = 0;
-int up[N][LOG];
-int depth[N];
-
-vector<int> adj[N];
-
-int parent[N], bossTime[N];
-int packetReceiver[N], packetTime[N];
-bool ans[N];
-
-struct Query {
-    int x, packet, id;
+struct Segment {
+    int l, r;
 };
 
-vector<Query> queries[N];
+struct Gap {
+    int a, b, id;
+};
 
-void dfs(int u, int p)
+int bit[MAX];
+
+void update(int i, int val)
 {
-    tin[u] = ++timer;
-    up[u][0] = p;
-
-    for (int j = 1; j < LOG; j++)
-        up[u][j] = up[up[u][j - 1]][j - 1];
-
-    for (int v : adj[u])
+    while (i < MAX)
     {
-        if (v == p) continue;
-        depth[v] = depth[u] + 1;
-        dfs(v, u);
+        bit[i] += val;
+        i += i & -i;
+    }
+}
+
+int query(int i)
+{
+    int sum = 0;
+
+    while (i > 0)
+    {
+        sum += bit[i];
+        i -= i & -i;
     }
 
-    tout[u] = timer;
+    return sum;
 }
 
 int main()
 {
     FAST
 
+    int n, m;
     cin >> n >> m;
 
-    vector<int> roots;
-    vector<int> packetReceiver(1);
-    vector<int> packetTime(1);
+    vector<Segment> seg(n);
 
-    struct Event {
-        int t, x, y;
-    };
+    for (int i = 0; i < n; i++)
+        cin >> seg[i].l >> seg[i].r;
 
-    vector<Event> events(m + 1);
+    vector<Gap> gaps;
+    vector<int> ans(m, 0);
 
-    for (int i = 1; i <= m; i++)
+    for (int i = 0; i < m; i++)
     {
-        int t;
-        cin >> t;
+        int cnt;
+        cin >> cnt;
 
-        if (t == 1)
+        vector<int> p(cnt);
+
+        for (int j = 0; j < cnt; j++)
+            cin >> p[j];
+
+        // Gap before the first point
+        gaps.push_back({0, p[0], i});
+
+        // Gaps between consecutive points
+        for (int j = 0; j + 1 < cnt; j++)
         {
-            int x, y;
-            cin >> x >> y;
-
-            events[i] = {t, x, y};
-            parent[x] = y;
-            bossTime[x] = i;
-            adj[y].push_back(x);
+            gaps.push_back({p[j], p[j + 1], i});
         }
-        else if (t == 2)
-        {
-            int x;
-            cin >> x;
 
-            packetReceiver.push_back(x);
-            packetTime.push_back(i);
-
-            events[i] = {t, x, 0};
-        }
-        else
-        {
-            int x, k;
-            cin >> x >> k;
-
-            events[i] = {t, x, k};
-        }
+        // Gap after the last point
+        gaps.push_back({p[cnt - 1], MAX, i});
     }
 
-    for (int i = 1; i <= n; i++)
-        if (parent[i] == 0)
-            roots.push_back(i);
+    // Sort segments by left endpoint (descending)
+    sort(seg.begin(), seg.end(),
+         [](const Segment &a, const Segment &b)
+         {
+             return a.l > b.l;
+         });
 
-    for (int r : roots)
-        dfs(r, 0);
+    // Sort gaps by their left boundary (descending)
+    sort(gaps.begin(), gaps.end(),
+         [](const Gap &a, const Gap &b)
+         {
+             return a.a > b.a;
+         });
 
-    int packet = 0;
+    int j = 0;
 
-    for (int i = 1; i <= m; i++)
+    for (const auto &g : gaps)
     {
-        if (events[i].t == 2)
+        // Add segments whose left endpoint is > g.a
+        while (j < n && seg[j].l > g.a)
         {
-            packet++;
+            update(seg[j].r, 1);
+            j++;
         }
-        else if (events[i].t == 3)
-        {
-            int x = events[i].x;
-            int k = events[i].y;
 
-            int receiver = packetReceiver[k];
-            int time = packetTime[k];
+        // Count segments with:
+        // l > g.a AND r < g.b
+        int cnt = query(g.b - 1);
 
-            bool ok = false;
+        ans[g.id] += cnt;
+    }
 
-            int u = receiver;
-
-            while (u != 0)
-            {
-                if (u == x)
-                {
-                    ok = true;
-                    break;
-                }
-
-                if (bossTime[u] > time)
-                    break;
-
-                u = parent[u];
-            }
-
-            cout << (ok ? "YES" : "NO") << '\n';
-        }
+    // Total segments - segments not containing any point
+    for (int i = 0; i < m; i++)
+    {
+        cout << n - ans[i] << '\n';
     }
 
     return 0;
