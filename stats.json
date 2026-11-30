@@ -180,9 +180,9 @@
     }
   },
   "gfg": {
-    "solved": 9,
+    "solved": 10,
     "easy": 0,
-    "medium": 9,
+    "medium": 10,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -247,6 +247,13 @@
         "language": "C++",
         "platformDifficulty": "Medium",
         "two-pairs-with-same-sum.cpp": "synced"
+      },
+      "count-paths-between-two-vertices": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "count-paths-between-two-vertices.cpp": "synced",
+        "README.md": "synced"
       }
     }
   },
