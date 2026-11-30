@@ -102,8 +102,8 @@
     }
   },
   "codechef": {
-    "solved": 10,
-    "easy": 10,
+    "solved": 11,
+    "easy": 11,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -175,6 +175,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "TFPAPER-true-and-false-paper.42": "synced",
+        "README.md": "synced"
+      },
+      "DISCNT-discount": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "DISCNT-discount.42": "synced",
         "README.md": "synced"
       }
     }
