@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 13,
+    "solved": 14,
     "easy": 3,
-    "medium": 6,
+    "medium": 7,
     "hard": 4,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -90,6 +90,13 @@
         "platformDifficulty": "Hard",
         "language": "C++",
         "2076-process-restricted-friend-requests.cpp": "synced",
+        "README.md": "synced"
+      },
+      "1357-apply-discount-every-n-orders": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "1357-apply-discount-every-n-orders.cpp": "synced",
         "README.md": "synced"
       }
     }
