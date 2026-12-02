@@ -194,9 +194,9 @@
     }
   },
   "gfg": {
-    "solved": 10,
+    "solved": 11,
     "easy": 0,
-    "medium": 10,
+    "medium": 11,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -267,6 +267,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "count-paths-between-two-vertices.cpp": "synced",
+        "README.md": "synced"
+      },
+      "bipartite-graph": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "bipartite-graph.cpp": "synced",
         "README.md": "synced"
       }
     }
