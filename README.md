@@ -114,6 +114,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [145E-lucky-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2400/145E-lucky-queries) |
 | [208E-blood-cousins](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/208E-blood-cousins) |
+| [301D-yaroslav-and-divisors](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/301D-yaroslav-and-divisors) |
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
 | [369E-valera-and-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369E-valera-and-queries) |
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
