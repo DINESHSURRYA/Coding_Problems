@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 15,
+    "solved": 16,
     "easy": 3,
-    "medium": 8,
+    "medium": 9,
     "hard": 4,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -104,6 +104,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "1202-smallest-string-with-swaps.cpp": "synced",
+        "README.md": "synced"
+      },
+      "1201-ugly-number-iii": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "1201-ugly-number-iii.cpp": "synced",
         "README.md": "synced"
       }
     }
