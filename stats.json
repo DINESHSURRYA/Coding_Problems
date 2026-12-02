@@ -293,10 +293,10 @@
     }
   },
   "codeforces": {
-    "solved": 31,
+    "solved": 32,
     "easy": 0,
     "medium": 0,
-    "hard": 11,
+    "hard": 12,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -513,6 +513,13 @@
         "platformDifficulty": "2100",
         "language": "C++",
         "466E-information-graph.cpp": "synced",
+        "README.md": "synced"
+      },
+      "369E-valera-and-queries": {
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
+        "language": "C++",
+        "369E-valera-and-queries.cpp": "synced",
         "README.md": "synced"
       }
     }
