@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 17,
-    "easy": 3,
+    "solved": 18,
+    "easy": 4,
     "medium": 9,
     "hard": 5,
     "shas": {
@@ -118,6 +118,13 @@
         "platformDifficulty": "Hard",
         "language": "C++",
         "1203-sort-items-by-groups-respecting-dependencies.cpp": "synced",
+        "README.md": "synced"
+      },
+      "3884-first-matching-character-from-both-ends": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "3884-first-matching-character-from-both-ends.cpp": "synced",
         "README.md": "synced"
       }
     }
