@@ -229,9 +229,9 @@
     }
   },
   "gfg": {
-    "solved": 12,
+    "solved": 11,
     "easy": 0,
-    "medium": 12,
+    "medium": 11,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -310,21 +310,14 @@
         "language": "C++",
         "bipartite-graph.cpp": "synced",
         "README.md": "synced"
-      },
-      "directed-graph-cycle": {
-        "difficulty": "medium",
-        "platformDifficulty": "Medium",
-        "language": "C++",
-        "directed-graph-cycle.cpp": "synced",
-        "README.md": "synced"
       }
     }
   },
   "codeforces": {
-    "solved": 33,
+    "solved": 34,
     "easy": 0,
     "medium": 0,
-    "hard": 13,
+    "hard": 14,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -555,6 +548,13 @@
         "platformDifficulty": "2200",
         "language": "C++",
         "301D-yaroslav-and-divisors.cpp": "synced",
+        "README.md": "synced"
+      },
+      "294E-shaass-the-great": {
+        "difficulty": "hard",
+        "platformDifficulty": "2300",
+        "language": "C++",
+        "294E-shaass-the-great.cpp": "synced",
         "README.md": "synced"
       }
     }
