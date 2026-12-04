@@ -123,8 +123,8 @@
     }
   },
   "codechef": {
-    "solved": 12,
-    "easy": 12,
+    "solved": 13,
+    "easy": 13,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -210,6 +210,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "HEIGHTRATION-height-of-rationals.42": "synced",
+        "README.md": "synced"
+      },
+      "INSTAGRAM": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "INSTAGRAM.42": "synced",
         "README.md": "synced"
       }
     }
