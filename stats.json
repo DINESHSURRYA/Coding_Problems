@@ -342,10 +342,10 @@
     }
   },
   "codeforces": {
-    "solved": 34,
+    "solved": 35,
     "easy": 0,
     "medium": 0,
-    "hard": 14,
+    "hard": 15,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -583,6 +583,13 @@
         "platformDifficulty": "2300",
         "language": "C++",
         "294E-shaass-the-great.cpp": "synced",
+        "README.md": "synced"
+      },
+      "375D-tree-and-queries": {
+        "difficulty": "hard",
+        "platformDifficulty": "2400",
+        "language": "C++",
+        "375D-tree-and-queries.cpp": "synced",
         "README.md": "synced"
       }
     }
