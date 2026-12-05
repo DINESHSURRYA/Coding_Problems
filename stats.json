@@ -137,8 +137,8 @@
     }
   },
   "codechef": {
-    "solved": 13,
-    "easy": 13,
+    "solved": 14,
+    "easy": 14,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -231,6 +231,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "INSTAGRAM.42": "synced",
+        "README.md": "synced"
+      },
+      "VOLCONTROL-volume-control": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "VOLCONTROL-volume-control.42": "synced",
         "README.md": "synced"
       }
     }
