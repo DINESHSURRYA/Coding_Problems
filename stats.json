@@ -236,9 +236,9 @@
     }
   },
   "gfg": {
-    "solved": 11,
+    "solved": 13,
     "easy": 0,
-    "medium": 11,
+    "medium": 13,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -316,6 +316,20 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "bipartite-graph.cpp": "synced",
+        "README.md": "synced"
+      },
+      "directed-graph-cycle": {
+        "README.md": "synced",
+        "difficulty": "medium",
+        "directed-graph-cycle.cpp": "synced",
+        "language": "C++",
+        "platformDifficulty": "Medium"
+      },
+      "count-strongly-connected-components": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "count-strongly-connected-components.cpp": "synced",
         "README.md": "synced"
       }
     }

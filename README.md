@@ -201,6 +201,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [2076-process-restricted-friend-requests](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/2076-process-restricted-friend-requests) |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
 | [count-paths-between-two-vertices](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-paths-between-two-vertices) |
+| [count-strongly-connected-components](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-strongly-connected-components) |
 ## graphs
 |  |
 | ------- |
@@ -361,6 +362,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [character-at-position-in-infinite-string](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/character-at-position-in-infinite-string) |
 | [min-flips-for-alternate](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/min-flips-for-alternate) |
 | [repeated-pattern-check](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/repeated-pattern-check) |
+## Strongly Connected Components
+|  |
+| ------- |
+| [count-strongly-connected-components](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-strongly-connected-components) |
 ## Suffix Array
 |  |
 | ------- |
