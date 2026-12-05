@@ -119,6 +119,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
 | [369E-valera-and-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369E-valera-and-queries) |
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
+| [375D-tree-and-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2400/375D-tree-and-queries) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -142,6 +143,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [208E-blood-cousins](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/208E-blood-cousins) |
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
 | [369D-valera-and-fools](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369D-valera-and-fools) |
+| [375D-tree-and-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2400/375D-tree-and-queries) |
 | [466E-information-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/466E-information-graph) |
 ## Directed Acyclic Graph
 |  |
@@ -388,6 +390,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [208E-blood-cousins](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/208E-blood-cousins) |
 | [294E-shaass-the-great](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2300/294E-shaass-the-great) |
+| [375D-tree-and-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2400/375D-tree-and-queries) |
 | [466E-information-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/466E-information-graph) |
 ## Two Pointers
 |  |
