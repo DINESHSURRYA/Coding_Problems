@@ -50,6 +50,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## BFS
 |  |
 | ------- |
+| [ancestor-nodes-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/ancestor-nodes-in-dag) |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
 ## Binary Representation
 |  |
@@ -135,6 +136,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## DFS
 |  |
 | ------- |
+| [ancestor-nodes-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/ancestor-nodes-in-dag) |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
 | [count-paths-between-two-vertices](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-paths-between-two-vertices) |
 ## dfs and similar
@@ -201,6 +203,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/2076-process-restricted-friend-requests) |
+| [ancestor-nodes-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/ancestor-nodes-in-dag) |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
 | [count-paths-between-two-vertices](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-paths-between-two-vertices) |
 | [count-strongly-connected-components](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-strongly-connected-components) |
@@ -380,6 +383,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/1203-sort-items-by-groups-respecting-dependencies) |
+| [ancestor-nodes-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/ancestor-nodes-in-dag) |
 ## Tree
 |  |
 | ------- |

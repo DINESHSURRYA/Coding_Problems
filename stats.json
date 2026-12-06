@@ -243,9 +243,9 @@
     }
   },
   "gfg": {
-    "solved": 13,
+    "solved": 14,
     "easy": 0,
-    "medium": 13,
+    "medium": 14,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -337,6 +337,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "count-strongly-connected-components.cpp": "synced",
+        "README.md": "synced"
+      },
+      "ancestor-nodes-in-dag": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "ancestor-nodes-in-dag.cpp": "synced",
         "README.md": "synced"
       }
     }
