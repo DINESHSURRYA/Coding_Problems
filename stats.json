@@ -349,10 +349,10 @@
     }
   },
   "codeforces": {
-    "solved": 35,
+    "solved": 36,
     "easy": 0,
     "medium": 0,
-    "hard": 15,
+    "hard": 16,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -597,6 +597,13 @@
         "platformDifficulty": "2400",
         "language": "C++",
         "375D-tree-and-queries.cpp": "synced",
+        "README.md": "synced"
+      },
+      "342E-xenia-and-tree": {
+        "difficulty": "hard",
+        "platformDifficulty": "2400",
+        "language": "C++",
+        "342E-xenia-and-tree.cpp": "synced",
         "README.md": "synced"
       }
     }
