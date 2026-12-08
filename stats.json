@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 20,
+    "solved": 21,
     "easy": 4,
-    "medium": 11,
+    "medium": 12,
     "hard": 5,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -139,6 +139,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "2256-minimum-average-difference.cpp": "synced",
+        "README.md": "synced"
+      },
+      "2086-minimum-number-of-food-buckets-to-feed-the-hamsters": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp": "synced",
         "README.md": "synced"
       }
     }
