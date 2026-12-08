@@ -377,8 +377,8 @@
     }
   },
   "codeforces": {
-    "solved": 37,
-    "easy": 1,
+    "solved": 38,
+    "easy": 2,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -639,6 +639,13 @@
         "platformDifficulty": "800",
         "language": "C++",
         "71A-way-too-long-words.cpp": "synced",
+        "README.md": "synced"
+      },
+      "443A-anton-and-letters": {
+        "difficulty": "easy",
+        "platformDifficulty": "800",
+        "language": "C++",
+        "443A-anton-and-letters.cpp": "synced",
         "README.md": "synced"
       }
     }
