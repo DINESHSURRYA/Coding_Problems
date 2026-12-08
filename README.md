@@ -54,6 +54,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [ancestor-nodes-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/ancestor-nodes-in-dag) |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
+| [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
 ## Binary Representation
 |  |
 | ------- |
@@ -221,6 +222,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [count-paths-between-two-vertices](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-paths-between-two-vertices) |
 | [count-strongly-connected-components](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-strongly-connected-components) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
+| [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
 ## graphs
 |  |
 | ------- |
@@ -321,6 +323,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [1352-product-of-the-last-k-numbers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1352-product-of-the-last-k-numbers) |
 | [2256-minimum-average-difference](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/2256-minimum-average-difference) |
 | [longest-subarray-sum-divisible-by-k](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-subarray-sum-divisible-by-k) |
+## Queue
+|  |
+| ------- |
+| [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
 ## Recursion
 |  |
 | ------- |
@@ -338,6 +344,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
+## Shortest Path
+|  |
+| ------- |
+| [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
 ## shortest paths
 |  |
 | ------- |

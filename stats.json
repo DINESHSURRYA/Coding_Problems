@@ -257,9 +257,9 @@
     }
   },
   "gfg": {
-    "solved": 15,
+    "solved": 16,
     "easy": 0,
-    "medium": 15,
+    "medium": 16,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -365,6 +365,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "minimum-spanning-tree.cpp": "synced",
+        "README.md": "synced"
+      },
+      "shortest-path-with-at-most-k-nodes": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "shortest-path-with-at-most-k-nodes.cpp": "synced",
         "README.md": "synced"
       }
     }
