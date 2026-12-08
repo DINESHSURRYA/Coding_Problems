@@ -110,7 +110,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
-| [443A-anton-and-letters](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/443A-anton-and-letters) |
 ## Count Possible Paths Two Vertices
 |  |
 | ------- |
@@ -267,7 +266,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
-| [443A-anton-and-letters](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/443A-anton-and-letters) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
 ## Inclusion-Exclusion Principle
 |  |
