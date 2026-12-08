@@ -377,8 +377,8 @@
     }
   },
   "codeforces": {
-    "solved": 36,
-    "easy": 0,
+    "solved": 37,
+    "easy": 1,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -632,6 +632,13 @@
         "platformDifficulty": "2400",
         "language": "C++",
         "342E-xenia-and-tree.cpp": "synced",
+        "README.md": "synced"
+      },
+      "71A-way-too-long-words": {
+        "difficulty": "easy",
+        "platformDifficulty": "800",
+        "language": "C++",
+        "71A-way-too-long-words.cpp": "synced",
         "README.md": "synced"
       }
     }

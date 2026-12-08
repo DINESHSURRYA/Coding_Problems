@@ -391,6 +391,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3331-find-subtree-sizes-after-changes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/3884-first-matching-character-from-both-ends) |
+## strings
+|  |
+| ------- |
+| [71A-way-too-long-words](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/71A-way-too-long-words) |
 ## Strings
 |  |
 | ------- |
