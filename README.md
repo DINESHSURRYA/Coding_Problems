@@ -239,6 +239,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [346C-number-transformation-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/346C-number-transformation-ii) |
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
+| [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
 ## Greedy
 |  |
 | ------- |
@@ -265,6 +266,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## implementation
 |  |
 | ------- |
+| [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
 ## Inclusion-Exclusion Principle
@@ -431,6 +433,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [342E-xenia-and-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2400/342E-xenia-and-tree) |
 | [375D-tree-and-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2400/375D-tree-and-queries) |
 | [466E-information-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/466E-information-graph) |
+## two pointers
+|  |
+| ------- |
+| [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
 ## Two Pointers
 |  |
 | ------- |

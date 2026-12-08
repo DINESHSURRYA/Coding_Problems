@@ -384,8 +384,8 @@
     }
   },
   "codeforces": {
-    "solved": 37,
-    "easy": 1,
+    "solved": 39,
+    "easy": 3,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -646,6 +646,20 @@
         "platformDifficulty": "800",
         "language": "C++",
         "71A-way-too-long-words.cpp": "synced",
+        "README.md": "synced"
+      },
+      "443A-anton-and-letters": {
+        "443A-anton-and-letters.cpp": "synced",
+        "README.md": "synced",
+        "difficulty": "easy",
+        "language": "C++",
+        "platformDifficulty": "800"
+      },
+      "381A-sereja-and-dima": {
+        "difficulty": "easy",
+        "platformDifficulty": "800",
+        "language": "C++",
+        "381A-sereja-and-dima.cpp": "synced",
         "README.md": "synced"
       }
     }
