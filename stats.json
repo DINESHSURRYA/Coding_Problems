@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "solved": 21,
+    "solved": 22,
     "easy": 4,
     "medium": 12,
-    "hard": 5,
+    "hard": 6,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
         "difficulty": "medium",
@@ -146,6 +146,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "2086-minimum-number-of-food-buckets-to-feed-the-hamsters.cpp": "synced",
+        "README.md": "synced"
+      },
+      "2301-match-substring-after-replacement": {
+        "difficulty": "hard",
+        "platformDifficulty": "Hard",
+        "language": "C++",
+        "2301-match-substring-after-replacement.cpp": "synced",
         "README.md": "synced"
       }
     }
