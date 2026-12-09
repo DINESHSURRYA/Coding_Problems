@@ -391,8 +391,8 @@
     }
   },
   "codeforces": {
-    "solved": 39,
-    "easy": 3,
+    "solved": 40,
+    "easy": 4,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -667,6 +667,13 @@
         "platformDifficulty": "800",
         "language": "C++",
         "381A-sereja-and-dima.cpp": "synced",
+        "README.md": "synced"
+      },
+      "405A-gravity-flip": {
+        "difficulty": "easy",
+        "platformDifficulty": "900",
+        "language": "C++",
+        "405A-gravity-flip.cpp": "synced",
         "README.md": "synced"
       }
     }
