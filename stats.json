@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 22,
+    "solved": 23,
     "easy": 4,
-    "medium": 12,
+    "medium": 13,
     "hard": 6,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -153,6 +153,13 @@
         "platformDifficulty": "Hard",
         "language": "C++",
         "2301-match-substring-after-replacement.cpp": "synced",
+        "README.md": "synced"
+      },
+      "2295-replace-elements-in-an-array": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "2295-replace-elements-in-an-array.cpp": "synced",
         "README.md": "synced"
       }
     }
