@@ -165,8 +165,8 @@
     }
   },
   "codechef": {
-    "solved": 15,
-    "easy": 15,
+    "solved": 17,
+    "easy": 17,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -273,6 +273,20 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "HOTCOLD-is-it-hot-or-cold.42": "synced",
+        "README.md": "synced"
+      },
+      "PROINC-profit-increment": {
+        "PROINC-profit-increment.42": "synced",
+        "README.md": "synced",
+        "difficulty": "easy",
+        "language": "42",
+        "platformDifficulty": "0-500"
+      },
+      "FBC-fill-the-bucket": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "FBC-fill-the-bucket.42": "synced",
         "README.md": "synced"
       }
     }
