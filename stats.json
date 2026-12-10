@@ -165,8 +165,8 @@
     }
   },
   "codechef": {
-    "solved": 16,
-    "easy": 16,
+    "solved": 15,
+    "easy": 15,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -273,13 +273,6 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "HOTCOLD-is-it-hot-or-cold.42": "synced",
-        "README.md": "synced"
-      },
-      "PROINC-profit-increment": {
-        "difficulty": "easy",
-        "platformDifficulty": "0-500",
-        "language": "42",
-        "PROINC-profit-increment.42": "synced",
         "README.md": "synced"
       }
     }
@@ -412,8 +405,8 @@
     }
   },
   "codeforces": {
-    "solved": 40,
-    "easy": 4,
+    "solved": 41,
+    "easy": 5,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -695,6 +688,13 @@
         "platformDifficulty": "900",
         "language": "C++",
         "405A-gravity-flip.cpp": "synced",
+        "README.md": "synced"
+      },
+      "454A-little-pony-and-crystal-mine": {
+        "difficulty": "easy",
+        "platformDifficulty": "800",
+        "language": "C++",
+        "454A-little-pony-and-crystal-mine.cpp": "synced",
         "README.md": "synced"
       }
     }
