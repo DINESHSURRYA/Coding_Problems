@@ -165,8 +165,8 @@
     }
   },
   "codechef": {
-    "solved": 15,
-    "easy": 15,
+    "solved": 16,
+    "easy": 16,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -273,6 +273,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "HOTCOLD-is-it-hot-or-cold.42": "synced",
+        "README.md": "synced"
+      },
+      "PROINC-profit-increment": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "PROINC-profit-increment.42": "synced",
         "README.md": "synced"
       }
     }
