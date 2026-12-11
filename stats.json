@@ -299,9 +299,9 @@
     }
   },
   "gfg": {
-    "solved": 17,
+    "solved": 18,
     "easy": 0,
-    "medium": 17,
+    "medium": 18,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -421,6 +421,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "shortest-cycle.cpp": "synced",
+        "README.md": "synced"
+      },
+      "graph-diameter": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "graph-diameter.cpp": "synced",
         "README.md": "synced"
       }
     }
