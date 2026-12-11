@@ -285,6 +285,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
 | [454A-little-pony-and-crystal-mine](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/454A-little-pony-and-crystal-mine) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
+| [510A-fox-and-snake](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/510A-fox-and-snake) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |

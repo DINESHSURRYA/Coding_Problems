@@ -433,8 +433,8 @@
     }
   },
   "codeforces": {
-    "solved": 41,
-    "easy": 5,
+    "solved": 42,
+    "easy": 6,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -723,6 +723,13 @@
         "platformDifficulty": "800",
         "language": "C++",
         "454A-little-pony-and-crystal-mine.cpp": "synced",
+        "README.md": "synced"
+      },
+      "510A-fox-and-snake": {
+        "difficulty": "easy",
+        "platformDifficulty": "800",
+        "language": "C++",
+        "510A-fox-and-snake.cpp": "synced",
         "README.md": "synced"
       }
     }
