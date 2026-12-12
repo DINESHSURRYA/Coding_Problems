@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 24,
+    "solved": 25,
     "easy": 4,
-    "medium": 14,
+    "medium": 15,
     "hard": 6,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -167,6 +167,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "3983-subsequence-after-one-replacement.cpp": "synced",
+        "README.md": "synced"
+      },
+      "3732-maximum-product-of-three-elements-after-one-replacement": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "3732-maximum-product-of-three-elements-after-one-replacement.cpp": "synced",
         "README.md": "synced"
       }
     }
