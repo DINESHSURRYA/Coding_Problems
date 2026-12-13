@@ -6,22 +6,12 @@ int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
 
-    int n;
-    string s;
+    int n, m;
+    cin >> n >> m;
 
-    cin >> n >> s;
+    int ans = n + (n - 1) / (m - 1);
 
-    int changes = 0;
-
-    for (int i = 0; i < n; i++) {
-        changes++;
-
-        if (s[i] == '0') {
-            break;
-        }
-    }
-
-    cout << changes << '\n';
+    cout << ans << '\n';
 
     return 0;
 }
