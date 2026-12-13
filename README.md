@@ -19,6 +19,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Amazon
 |  |
 | ------- |
+| [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 | [smallest-subarray-sum-greater-than-x](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/smallest-subarray-sum-greater-than-x) |
 ## Arrays
@@ -57,6 +58,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [ancestor-nodes-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/ancestor-nodes-in-dag) |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
+| [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [shortest-cycle](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-cycle) |
 | [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
 ## Binary Representation
@@ -152,6 +154,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
 | [count-paths-between-two-vertices](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-paths-between-two-vertices) |
 | [graph-diameter](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/graph-diameter) |
+| [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [shortest-cycle](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-cycle) |
 ## dfs and similar
 |  |
@@ -221,6 +224,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Google
 |  |
 | ------- |
+| [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [smallest-subarray-sum-greater-than-x](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/smallest-subarray-sum-greater-than-x) |
 ## Graph Theory
 |  |
@@ -232,6 +236,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [count-paths-between-two-vertices](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-paths-between-two-vertices) |
 | [count-strongly-connected-components](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-strongly-connected-components) |
 | [graph-diameter](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/graph-diameter) |
+| [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 | [shortest-cycle](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-cycle) |
 | [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
@@ -292,10 +297,18 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1201-ugly-number-iii) |
+## JUSPAY
+|  |
+| ------- |
+| [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 ## Least Common Multiple
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1201-ugly-number-iii) |
+## Length Of Longest Cycle In A Graph
+|  |
+| ------- |
+| [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 ## Longest Subarray Sum Divisible K
 |  |
 | ------- |
