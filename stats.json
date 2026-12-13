@@ -457,7 +457,7 @@
     "solved": 42,
     "easy": 5,
     "medium": 0,
-    "hard": 15,
+    "hard": 14,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -656,8 +656,8 @@
         "README.md": "synced"
       },
       "208E-blood-cousins": {
-        "difficulty": "hard",
-        "platformDifficulty": "2100",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "208E-blood-cousins.cpp": "synced",
         "README.md": "synced"
