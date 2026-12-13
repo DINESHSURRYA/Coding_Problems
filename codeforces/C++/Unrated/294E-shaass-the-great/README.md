@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/294/problem/E">294E. Shaass the Great</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/294/problem/E">Codeforces</a>.</p>
