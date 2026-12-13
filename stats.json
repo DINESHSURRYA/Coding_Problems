@@ -457,7 +457,7 @@
     "solved": 42,
     "easy": 4,
     "medium": 0,
-    "hard": 13,
+    "hard": 12,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -623,9 +623,9 @@
       "463E-caisa-and-tree": {
         "463E-caisa-and-tree.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "hard",
+        "difficulty": "unknown",
         "language": "C++",
-        "platformDifficulty": "2100"
+        "platformDifficulty": "Unrated"
       },
       "366C-dima-and-salad": {
         "difficulty": "unknown",
