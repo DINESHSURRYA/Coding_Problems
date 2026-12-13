@@ -96,10 +96,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/1203-sort-items-by-groups-respecting-dependencies) |
-## brute force
-|  |
-| ------- |
-| [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 ## Check String Follows Anbn Pattern Not
 |  |
 | ------- |
@@ -295,7 +291,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
 | [454A-little-pony-and-crystal-mine](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/454A-little-pony-and-crystal-mine) |
-| [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [465A-inc-arg](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/465A-inc-arg) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
 | [510A-fox-and-snake](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/510A-fox-and-snake) |
@@ -325,7 +320,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [346C-number-transformation-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/346C-number-transformation-ii) |
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
-| [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 ## Mathematics
 |  |
 | ------- |
