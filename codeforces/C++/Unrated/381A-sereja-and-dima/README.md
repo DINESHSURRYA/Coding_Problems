@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/381/problem/A">381A. Sereja and Dima</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/381/problem/A">Codeforces</a>.</p>
