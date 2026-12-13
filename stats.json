@@ -457,7 +457,7 @@
     "solved": 42,
     "easy": 5,
     "medium": 0,
-    "hard": 16,
+    "hard": 15,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -705,8 +705,8 @@
         "README.md": "synced"
       },
       "342E-xenia-and-tree": {
-        "difficulty": "hard",
-        "platformDifficulty": "2400",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "342E-xenia-and-tree.cpp": "synced",
         "README.md": "synced"
