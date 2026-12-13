@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/372/problem/C">372C. Watching Fireworks is Fun</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/372/problem/C">Codeforces</a>.</p>
