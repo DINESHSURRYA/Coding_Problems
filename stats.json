@@ -457,7 +457,7 @@
     "solved": 42,
     "easy": 4,
     "medium": 0,
-    "hard": 12,
+    "hard": 11,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -649,8 +649,8 @@
         "README.md": "synced"
       },
       "388B-fox-and-minimal-path": {
-        "difficulty": "hard",
-        "platformDifficulty": "1900",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "388B-fox-and-minimal-path.cpp": "synced",
         "README.md": "synced"
