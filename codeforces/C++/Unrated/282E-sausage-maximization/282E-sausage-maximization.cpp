@@ -4,120 +4,80 @@
 
 using namespace std;
 
-constexpr int MAXA = 2000005;
+// Trie structure for efficient maximum XOR queries
+struct TrieNode {
+    TrieNode* children[2];
+    TrieNode() {
+        children[0] = children[1] = nullptr;
+    }
+};
 
-int spf[MAXA];
-vector<int> primes;
-
-void sieve() {
-    for (int i = 2; i < MAXA; ++i) {
-        if (spf[i] == 0) {
-            spf[i] = i;
-            primes.push_back(i);
+void insert(TrieNode* root, long long val) {
+    TrieNode* curr = root;
+    for (int i = 40; i >= 0; --i) {
+        int bit = (val >> i) & 1;
+        if (!curr->children[bit]) {
+            curr->children[bit] = new TrieNode();
         }
-        for (int p : primes) {
-            long long prod = 1LL * i * p;
-            if (prod >= MAXA) break;
-            spf[prod] = p;
-            if (i % p == 0) break;
-        }
+        curr = curr->children[bit];
     }
 }
 
-vector<int> get_distinct_primes(int x) {
-    vector<int> res;
-    while (x > 1) {
-        int p = spf[x];
-        res.push_back(p);
-        while (x % p == 0) {
-            x /= p;
+long long query(TrieNode* root, long long val) {
+    TrieNode* curr = root;
+    long long max_xor = 0;
+    for (int i = 40; i >= 0; --i) {
+        int bit = (val >> i) & 1;
+        int target_bit = 1 - bit; // We want the opposite bit to maximize XOR
+        if (curr->children[target_bit]) {
+            max_xor |= (1LL << i);
+            curr = curr->children[target_bit];
+        } else {
+            curr = curr->children[bit];
         }
     }
-    return res;
-}
-
-int n, q;
-vector<int> a;
-vector<vector<int>> adj;
-vector<int> ans;
-vector<vector<pair<int, int>>> prime_stack; // prime -> stack of {depth, node}
-
-void dfs(int u, int parent, int depth) {
-    vector<int> pf = get_distinct_primes(a[u]);
-
-    int best_depth = -1;
-    int best_node = -1;
-
-    for (int p : pf) {
-        if (!prime_stack[p].empty()) {
-            auto [d, cand] = prime_stack[p].back();
-            if (d > best_depth) {
-                best_depth = d;
-                best_node = cand;
-            }
-        }
-    }
-    ans[u] = best_node;
-
-    for (int p : pf) {
-        prime_stack[p].push_back({depth, u});
-    }
-
-    for (int v : adj[u]) {
-        if (v != parent) {
-            dfs(v, u, depth + 1);
-        }
-    }
-
-    for (int p : pf) {
-        prime_stack[p].pop_back();
-    }
+    return max_xor;
 }
 
 int main() {
     ios_base::sync_with_stdio(false);
-    cin.tie(nullptr);
+    cin.tie(NULL);
 
-    sieve();
+    int n;
+    if (!(cin >> n)) return 0;
 
-    if (!(cin >> n >> q)) return 0;
-
-    a.resize(n + 1);
-    for (int i = 1; i <= n; ++i) {
+    vector<long long> a(n);
+    for (int i = 0; i < n; ++i) {
         cin >> a[i];
     }
 
-    adj.assign(n + 1, {});
-    for (int i = 0; i < n - 1; ++i) {
-        int u, v;
-        cin >> u >> v;
-        adj[u].push_back(v);
-        adj[v].push_back(u);
+    // Prefix XORs (prefix_xor[i] stores XOR sum of first i elements)
+    vector<long long> pref(n + 1, 0);
+    for (int i = 0; i < n; ++i) {
+        pref[i + 1] = pref[i] ^ a[i];
     }
 
-    ans.assign(n + 1, -1);
-    prime_stack.assign(MAXA, {});
+    TrieNode* root = new TrieNode();
+    
+    // Insert all prefix XORs into the Trie (including the empty prefix 0)
+    for (int i = 0; i <= n; ++i) {
+        insert(root, pref[i]);
+    }
 
-    bool dirty = true;
+    long long max_total_xor = 0;
+    long long suff_xor = 0;
 
-    for (int i = 0; i < q; ++i) {
-        int type;
-        cin >> type;
-        if (type == 1) {
-            int v;
-            cin >> v;
-            if (dirty) {
-                dfs(1, 0, 0);
-                dirty = false;
-            }
-            cout << ans[v] << '\n';
-        } else {
-            int v, w;
-            cin >> v >> w;
-            a[v] = w;
-            dirty = true;
+    // Try all possible suffixes (from taking 0 elements from suffix up to all n)
+    for (int i = n; i >= 0; --i) {
+        // Query the Trie with the current suffix XOR to find the best prefix XOR
+        max_total_xor = max(max_total_xor, query(root, suff_xor));
+        
+        if (i > 0) {
+            suff_xor ^= a[i - 1];
         }
     }
+
+    cout << max_total_xor << "\n";
 
     return 0;
 }
