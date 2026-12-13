@@ -455,7 +455,7 @@
   },
   "codeforces": {
     "solved": 42,
-    "easy": 6,
+    "easy": 5,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -740,8 +740,8 @@
         "README.md": "synced"
       },
       "454A-little-pony-and-crystal-mine": {
-        "difficulty": "easy",
-        "platformDifficulty": "800",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "454A-little-pony-and-crystal-mine.cpp": "synced",
         "README.md": "synced"

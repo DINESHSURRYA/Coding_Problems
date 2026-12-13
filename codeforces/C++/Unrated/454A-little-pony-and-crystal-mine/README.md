@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/454/problem/A">454A. Little Pony and Crystal Mine</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/454/problem/A">Codeforces</a>.</p>
