@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/369/problem/D">369D. Valera and Fools</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/369/problem/D">Codeforces</a>.</p>
