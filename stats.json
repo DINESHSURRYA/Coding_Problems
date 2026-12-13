@@ -455,7 +455,7 @@
   },
   "codeforces": {
     "solved": 42,
-    "easy": 5,
+    "easy": 4,
     "medium": 0,
     "hard": 14,
     "shas": {
@@ -747,8 +747,8 @@
         "README.md": "synced"
       },
       "510A-fox-and-snake": {
-        "difficulty": "easy",
-        "platformDifficulty": "800",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "510A-fox-and-snake.cpp": "synced",
         "README.md": "synced"
