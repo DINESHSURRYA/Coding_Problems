@@ -455,7 +455,7 @@
   },
   "codeforces": {
     "solved": 42,
-    "easy": 4,
+    "easy": 3,
     "medium": 0,
     "hard": 11,
     "shas": {
@@ -721,9 +721,9 @@
       "443A-anton-and-letters": {
         "443A-anton-and-letters.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "easy",
+        "difficulty": "unknown",
         "language": "C++",
-        "platformDifficulty": "800"
+        "platformDifficulty": "Unrated"
       },
       "381A-sereja-and-dima": {
         "difficulty": "easy",
