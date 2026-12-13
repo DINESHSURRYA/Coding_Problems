@@ -457,7 +457,7 @@
     "solved": 42,
     "easy": 3,
     "medium": 0,
-    "hard": 9,
+    "hard": 8,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -684,8 +684,8 @@
         "README.md": "synced"
       },
       "301D-yaroslav-and-divisors": {
-        "difficulty": "hard",
-        "platformDifficulty": "2200",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "301D-yaroslav-and-divisors.cpp": "synced",
         "README.md": "synced"
