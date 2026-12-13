@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/510/problem/A">510A. Fox And Snake</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/510/problem/A">Codeforces</a>.</p>
