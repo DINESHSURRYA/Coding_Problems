@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "solved": 26,
+    "solved": 27,
     "easy": 5,
     "medium": 15,
-    "hard": 6,
+    "hard": 7,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
         "difficulty": "medium",
@@ -181,6 +181,13 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "1844-replace-all-digits-with-characters.cpp": "synced",
+        "README.md": "synced"
+      },
+      "2088-count-fertile-pyramids-in-a-land": {
+        "difficulty": "hard",
+        "platformDifficulty": "Hard",
+        "language": "C++",
+        "2088-count-fertile-pyramids-in-a-land.cpp": "synced",
         "README.md": "synced"
       }
     }
