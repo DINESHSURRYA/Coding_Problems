@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 27,
+    "solved": 28,
     "easy": 5,
-    "medium": 15,
+    "medium": 16,
     "hard": 7,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -188,6 +188,13 @@
         "platformDifficulty": "Hard",
         "language": "C++",
         "2088-count-fertile-pyramids-in-a-land.cpp": "synced",
+        "README.md": "synced"
+      },
+      "1992-find-all-groups-of-farmland": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "1992-find-all-groups-of-farmland.cpp": "synced",
         "README.md": "synced"
       }
     }
