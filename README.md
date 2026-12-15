@@ -267,6 +267,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
 | [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
+| [469A-i-wanna-be-the-guy](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/469A-i-wanna-be-the-guy) |
 ## Greedy
 |  |
 | ------- |
@@ -302,6 +303,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [454A-little-pony-and-crystal-mine](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/454A-little-pony-and-crystal-mine) |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [465A-inc-arg](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/465A-inc-arg) |
+| [469A-i-wanna-be-the-guy](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/469A-i-wanna-be-the-guy) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
 | [510A-fox-and-snake](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/510A-fox-and-snake) |
 ## Inclusion-Exclusion Principle
