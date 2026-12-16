@@ -485,7 +485,7 @@
     "solved": 43,
     "easy": 3,
     "medium": 0,
-    "hard": 7,
+    "hard": 6,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -579,8 +579,8 @@
         "README.md": "synced"
       },
       "362D-fools-and-foolproof-roads": {
-        "difficulty": "hard",
-        "platformDifficulty": "2100",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "362D-fools-and-foolproof-roads.cpp": "synced",
         "README.md": "synced"
