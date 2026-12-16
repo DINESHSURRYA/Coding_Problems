@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/469/problem/A">469A. I Wanna Be the Guy</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/469/problem/A">Codeforces</a>.</p>
