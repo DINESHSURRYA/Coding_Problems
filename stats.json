@@ -483,7 +483,7 @@
   },
   "codeforces": {
     "solved": 44,
-    "easy": 3,
+    "easy": 2,
     "medium": 0,
     "hard": 6,
     "shas": {
@@ -761,8 +761,8 @@
         "README.md": "synced"
       },
       "405A-gravity-flip": {
-        "difficulty": "easy",
-        "platformDifficulty": "900",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "405A-gravity-flip.cpp": "synced",
         "README.md": "synced"
@@ -789,11 +789,11 @@
         "README.md": "synced"
       },
       "460A-vasya-and-socks": {
-        "difficulty": "easy",
-        "platformDifficulty": "900",
-        "language": "C++",
         "460A-vasya-and-socks.cpp": "synced",
-        "README.md": "synced"
+        "README.md": "synced",
+        "difficulty": "easy",
+        "language": "C++",
+        "platformDifficulty": "900"
       }
     }
   }
