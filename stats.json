@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 28,
+    "solved": 29,
     "easy": 5,
-    "medium": 16,
+    "medium": 17,
     "hard": 7,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -195,6 +195,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "1992-find-all-groups-of-farmland.cpp": "synced",
+        "README.md": "synced"
+      },
+      "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element.cpp": "synced",
         "README.md": "synced"
       }
     }
