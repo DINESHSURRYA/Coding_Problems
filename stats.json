@@ -482,8 +482,8 @@
     }
   },
   "codeforces": {
-    "solved": 43,
-    "easy": 2,
+    "solved": 44,
+    "easy": 3,
     "medium": 0,
     "hard": 6,
     "shas": {
@@ -786,6 +786,13 @@
         "platformDifficulty": "Unrated",
         "language": "C++",
         "469A-i-wanna-be-the-guy.cpp": "synced",
+        "README.md": "synced"
+      },
+      "460A-vasya-and-socks": {
+        "difficulty": "easy",
+        "platformDifficulty": "900",
+        "language": "C++",
+        "460A-vasya-and-socks.cpp": "synced",
         "README.md": "synced"
       }
     }
