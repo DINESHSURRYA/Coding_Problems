@@ -483,9 +483,9 @@
   },
   "codeforces": {
     "solved": 43,
-    "easy": 7,
+    "easy": 3,
     "medium": 0,
-    "hard": 16,
+    "hard": 8,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -607,8 +607,8 @@
         "README.md": "synced"
       },
       "369D-valera-and-fools": {
-        "difficulty": "hard",
-        "platformDifficulty": "2200",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "369D-valera-and-fools.cpp": "synced",
         "README.md": "synced"
@@ -637,9 +637,9 @@
       "592D-super-m": {
         "592D-super-m.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "hard",
+        "difficulty": "unknown",
         "language": "C++",
-        "platformDifficulty": "2200"
+        "platformDifficulty": "Unrated"
       },
       "507D-the-maths-lecture": {
         "difficulty": "hard",
@@ -651,9 +651,9 @@
       "463E-caisa-and-tree": {
         "463E-caisa-and-tree.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "hard",
+        "difficulty": "unknown",
         "language": "C++",
-        "platformDifficulty": "2100"
+        "platformDifficulty": "Unrated"
       },
       "366C-dima-and-salad": {
         "difficulty": "unknown",
@@ -677,15 +677,15 @@
         "README.md": "synced"
       },
       "388B-fox-and-minimal-path": {
-        "difficulty": "hard",
-        "platformDifficulty": "1900",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "388B-fox-and-minimal-path.cpp": "synced",
         "README.md": "synced"
       },
       "208E-blood-cousins": {
-        "difficulty": "hard",
-        "platformDifficulty": "2100",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "208E-blood-cousins.cpp": "synced",
         "README.md": "synced"
@@ -712,8 +712,8 @@
         "README.md": "synced"
       },
       "301D-yaroslav-and-divisors": {
-        "difficulty": "hard",
-        "platformDifficulty": "2200",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "301D-yaroslav-and-divisors.cpp": "synced",
         "README.md": "synced"
@@ -726,22 +726,22 @@
         "README.md": "synced"
       },
       "375D-tree-and-queries": {
-        "difficulty": "hard",
-        "platformDifficulty": "2400",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "375D-tree-and-queries.cpp": "synced",
         "README.md": "synced"
       },
       "342E-xenia-and-tree": {
-        "difficulty": "hard",
-        "platformDifficulty": "2400",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "342E-xenia-and-tree.cpp": "synced",
         "README.md": "synced"
       },
       "71A-way-too-long-words": {
-        "difficulty": "easy",
-        "platformDifficulty": "800",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "71A-way-too-long-words.cpp": "synced",
         "README.md": "synced"
@@ -749,9 +749,9 @@
       "443A-anton-and-letters": {
         "443A-anton-and-letters.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "easy",
+        "difficulty": "unknown",
         "language": "C++",
-        "platformDifficulty": "800"
+        "platformDifficulty": "Unrated"
       },
       "381A-sereja-and-dima": {
         "difficulty": "easy",
@@ -768,15 +768,15 @@
         "README.md": "synced"
       },
       "454A-little-pony-and-crystal-mine": {
-        "difficulty": "easy",
-        "platformDifficulty": "800",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "454A-little-pony-and-crystal-mine.cpp": "synced",
         "README.md": "synced"
       },
       "510A-fox-and-snake": {
-        "difficulty": "easy",
-        "platformDifficulty": "800",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "510A-fox-and-snake.cpp": "synced",
         "README.md": "synced"
