@@ -207,8 +207,8 @@
     }
   },
   "codechef": {
-    "solved": 17,
-    "easy": 17,
+    "solved": 18,
+    "easy": 18,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -329,6 +329,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "FBC-fill-the-bucket.42": "synced",
+        "README.md": "synced"
+      },
+      "MAXIMUMSUBS-maximum-submissions": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "MAXIMUMSUBS-maximum-submissions.42": "synced",
         "README.md": "synced"
       }
     }
@@ -485,7 +492,7 @@
     "solved": 44,
     "easy": 1,
     "medium": 0,
-    "hard": 5,
+    "hard": 6,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -663,8 +670,8 @@
         "README.md": "synced"
       },
       "346C-number-transformation-ii": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
         "language": "C++",
         "346C-number-transformation-ii.cpp": "synced",
         "README.md": "synced"
