@@ -334,9 +334,9 @@
     }
   },
   "gfg": {
-    "solved": 19,
+    "solved": 20,
     "easy": 0,
-    "medium": 19,
+    "medium": 20,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -470,6 +470,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "longest-cycle-in-special-graph.cpp": "synced",
+        "README.md": "synced"
+      },
+      "euler-circuit-and-path": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "euler-circuit-and-path.cpp": "synced",
         "README.md": "synced"
       }
     }
