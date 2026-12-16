@@ -483,7 +483,7 @@
   },
   "codeforces": {
     "solved": 43,
-    "easy": 3,
+    "easy": 2,
     "medium": 0,
     "hard": 6,
     "shas": {
@@ -782,8 +782,8 @@
         "README.md": "synced"
       },
       "469A-i-wanna-be-the-guy": {
-        "difficulty": "easy",
-        "platformDifficulty": "800",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "469A-i-wanna-be-the-guy.cpp": "synced",
         "README.md": "synced"
