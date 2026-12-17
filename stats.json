@@ -499,7 +499,7 @@
     "solved": 45,
     "easy": 2,
     "medium": 0,
-    "hard": 5,
+    "hard": 4,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -733,8 +733,8 @@
         "README.md": "synced"
       },
       "294E-shaass-the-great": {
-        "difficulty": "hard",
-        "platformDifficulty": "2300",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "294E-shaass-the-great.cpp": "synced",
         "README.md": "synced"
