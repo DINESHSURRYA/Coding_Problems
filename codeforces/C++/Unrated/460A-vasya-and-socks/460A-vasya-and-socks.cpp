@@ -1,22 +1,20 @@
-
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-    ios::sync_with_stdio(false);
-    cin.tie(nullptr);
+    int n, s;
+    cin >> n >> s;
 
-    int a, b, c;
-    cin >> a >> b >> c;
+    int ans = -1;
 
-    int ans = max({
-        a + b + c,
-        a * b * c,
-        (a + b) * c,
-        a * (b + c),
-        a + b * c,
-        a * b + c
-    });
+    for (int i = 0; i < n; i++) {
+        int x, y;
+        cin >> x >> y;
+
+        if (x < s || (x == s && y == 0)) {
+            ans = max(ans, (100 - y) % 100);
+        }
+    }
 
     cout << ans << '\n';
 
