@@ -107,6 +107,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
+| [479A-expression](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1000/479A-expression) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
 ## Check String Follows Anbn Pattern Not
 |  |
@@ -351,6 +352,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
+| [479A-expression](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1000/479A-expression) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
 ## Mathematics
 |  |
