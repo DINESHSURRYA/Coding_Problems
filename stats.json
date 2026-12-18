@@ -362,9 +362,9 @@
     }
   },
   "gfg": {
-    "solved": 20,
+    "solved": 21,
     "easy": 0,
-    "medium": 20,
+    "medium": 21,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -505,6 +505,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "euler-circuit-and-path.cpp": "synced",
+        "README.md": "synced"
+      },
+      "shortest-path-from-source-to-destination": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "shortest-path-from-source-to-destination.cpp": "synced",
         "README.md": "synced"
       }
     }

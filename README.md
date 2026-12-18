@@ -133,6 +133,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [count-paths-between-two-vertices](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/count-paths-between-two-vertices) |
+## DA / Data Science & AI
+|  |
+| ------- |
+| [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## Data Stream
 |  |
 | ------- |
@@ -161,6 +165,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1357-apply-discount-every-n-orders) |
+## Development
+|  |
+| ------- |
+| [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## DFS
 |  |
 | ------- |
@@ -197,6 +205,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [369D-valera-and-fools](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369D-valera-and-fools) |
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
+## DSA / Placements
+|  |
+| ------- |
+| [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## dsu
 |  |
 | ------- |
@@ -238,6 +250,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
+## GATE Prep
+|  |
+| ------- |
+| [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## Goldman Sachs
 |  |
 | ------- |
@@ -262,6 +278,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 | [shortest-cycle](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-cycle) |
+| [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 | [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
 ## graphs
 |  |
@@ -433,6 +450,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
+## Shortest Path In An Undirected Graph
+|  |
+| ------- |
+| [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## shortest paths
 |  |
 | ------- |
