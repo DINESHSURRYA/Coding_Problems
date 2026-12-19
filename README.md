@@ -207,6 +207,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [369D-valera-and-fools](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369D-valera-and-fools) |
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
+| [543A-writing-code](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1800/543A-writing-code) |
 ## DSA / Placements
 |  |
 | ------- |
