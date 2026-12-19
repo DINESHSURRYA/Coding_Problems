@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 31,
-    "easy": 5,
+    "solved": 32,
+    "easy": 6,
     "medium": 18,
     "hard": 8,
     "shas": {
@@ -216,6 +216,13 @@
         "platformDifficulty": "Hard",
         "language": "C++",
         "3500-minimum-cost-to-divide-array-into-subarrays.cpp": "synced",
+        "README.md": "synced"
+      },
+      "1961-check-if-string-is-a-prefix-of-array": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "1961-check-if-string-is-a-prefix-of-array.cpp": "synced",
         "README.md": "synced"
       }
     }
