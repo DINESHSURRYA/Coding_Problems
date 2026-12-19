@@ -2,6 +2,9 @@
 using namespace std;
 
 int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
     int n, m, b, mod;
     cin >> n >> m >> b >> mod;
 
@@ -11,34 +14,36 @@ int main() {
     }
 
     vector<vector<int>> dp(m + 1, vector<int>(b + 1, 0));
+    vector<vector<int>> ndp(m + 1, vector<int>(b + 1, 0));
 
     dp[0][0] = 1;
 
     for (int i = 0; i < n; i++) {
-        vector<vector<int>> ndp(m + 1, vector<int>(b + 1, 0));
 
-        for (int lines = 0; lines <= m; lines++) {
-            for (int bugs = 0; bugs <= b; bugs++) {
-                if (dp[lines][bugs] == 0) continue;
+        for (int j = 0; j <= m; j++) {
+            for (int k = 0; k <= b; k++) {
 
-                for (int k = 0; lines + k <= m; k++) {
-                    int newBugs = bugs + k * a[i];
+                long long ways = dp[j][k];
 
-                    if (newBugs > b) break;
-
-                    ndp[lines + k][newBugs] =
-                        (ndp[lines + k][newBugs] + dp[lines][bugs]) % mod;
+                if (j > 0 && k >= a[i]) {
+                    ways += ndp[j - 1][k - a[i]];
                 }
+
+                ndp[j][k] = ways % mod;
             }
         }
 
-        dp = ndp;
+        dp.swap(ndp);
+
+        for (int j = 0; j <= m; j++) {
+            fill(ndp[j].begin(), ndp[j].end(), 0);
+        }
     }
 
     int ans = 0;
 
-    for (int bugs = 0; bugs <= b; bugs++) {
-        ans = (ans + dp[m][bugs]) % mod;
+    for (int k = 0; k <= b; k++) {
+        ans = (ans + (long long)dp[m][k]) % mod;
     }
 
     cout << ans << '\n';
