@@ -525,7 +525,7 @@
   },
   "codeforces": {
     "solved": 47,
-    "easy": 10,
+    "easy": 9,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -838,8 +838,8 @@
         "README.md": "synced"
       },
       "483A-counterexample": {
-        "difficulty": "easy",
-        "platformDifficulty": "1100",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "483A-counterexample.cpp": "synced",
         "README.md": "synced"
