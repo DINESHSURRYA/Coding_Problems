@@ -524,8 +524,8 @@
     }
   },
   "codeforces": {
-    "solved": 46,
-    "easy": 9,
+    "solved": 47,
+    "easy": 10,
     "medium": 0,
     "hard": 16,
     "shas": {
@@ -849,6 +849,13 @@
         "platformDifficulty": "Unrated",
         "language": "C++",
         "466A-cheap-travel.cpp": "synced",
+        "README.md": "synced"
+      },
+      "463A-caisa-and-sugar": {
+        "difficulty": "easy",
+        "platformDifficulty": "1200",
+        "language": "C++",
+        "463A-caisa-and-sugar.cpp": "synced",
         "README.md": "synced"
       }
     }

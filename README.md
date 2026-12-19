@@ -108,6 +108,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
+| [463A-caisa-and-sugar](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1200/463A-caisa-and-sugar) |
 | [479A-expression](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1000/479A-expression) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
 ## Check String Follows Anbn Pattern Not
@@ -334,6 +335,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
 | [454A-little-pony-and-crystal-mine](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/454A-little-pony-and-crystal-mine) |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
+| [463A-caisa-and-sugar](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1200/463A-caisa-and-sugar) |
 | [465A-inc-arg](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/465A-inc-arg) |
 | [469A-i-wanna-be-the-guy](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/469A-i-wanna-be-the-guy) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
