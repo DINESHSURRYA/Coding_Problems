@@ -524,9 +524,9 @@
     }
   },
   "codeforces": {
-    "solved": 47,
+    "solved": 48,
     "easy": 9,
-    "medium": 0,
+    "medium": 1,
     "hard": 16,
     "shas": {
       "486E-lis-of-sequence": {
@@ -856,6 +856,13 @@
         "platformDifficulty": "1200",
         "language": "C++",
         "463A-caisa-and-sugar.cpp": "synced",
+        "README.md": "synced"
+      },
+      "543A-writing-code": {
+        "difficulty": "medium",
+        "platformDifficulty": "1800",
+        "language": "C++",
+        "543A-writing-code.cpp": "synced",
         "README.md": "synced"
       }
     }
