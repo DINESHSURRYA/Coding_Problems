@@ -339,6 +339,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [463A-caisa-and-sugar](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1200/463A-caisa-and-sugar) |
 | [465A-inc-arg](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/465A-inc-arg) |
+| [466A-cheap-travel](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1200/466A-cheap-travel) |
 | [469A-i-wanna-be-the-guy](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/469A-i-wanna-be-the-guy) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
 | [507D-the-maths-lecture](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/507D-the-maths-lecture) |
