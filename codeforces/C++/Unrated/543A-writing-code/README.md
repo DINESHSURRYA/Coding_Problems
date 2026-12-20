@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/543/problem/A">543A. Writing Code</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/543/problem/A">Codeforces</a>.</p>
