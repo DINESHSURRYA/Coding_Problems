@@ -31,6 +31,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/2301-match-substring-after-replacement) |
@@ -401,6 +402,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [longest-subarray-sum-divisible-by-k](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-subarray-sum-divisible-by-k) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 | [sort-in-specific-order](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/sort-in-specific-order) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/2104-sum-of-subarray-ranges) |
 ## National Instruments
 |  |
 | ------- |
@@ -495,6 +500,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/2104-sum-of-subarray-ranges) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
