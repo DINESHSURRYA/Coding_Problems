@@ -532,7 +532,7 @@
   },
   "codeforces": {
     "solved": 49,
-    "easy": 3,
+    "easy": 2,
     "medium": 1,
     "hard": 2,
     "shas": {
@@ -859,8 +859,8 @@
         "README.md": "synced"
       },
       "463A-caisa-and-sugar": {
-        "difficulty": "easy",
-        "platformDifficulty": "1200",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "463A-caisa-and-sugar.cpp": "synced",
         "README.md": "synced"
@@ -873,11 +873,11 @@
         "README.md": "synced"
       },
       "479A-expression": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
-        "language": "C++",
         "479A-expression.cpp": "synced",
-        "README.md": "synced"
+        "README.md": "synced",
+        "difficulty": "unknown",
+        "language": "C++",
+        "platformDifficulty": "Unrated"
       }
     }
   }
