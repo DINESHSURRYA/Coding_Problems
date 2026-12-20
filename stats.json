@@ -531,8 +531,8 @@
     }
   },
   "codeforces": {
-    "solved": 49,
-    "easy": 2,
+    "solved": 50,
+    "easy": 3,
     "medium": 1,
     "hard": 2,
     "shas": {
@@ -878,6 +878,13 @@
         "difficulty": "unknown",
         "language": "C++",
         "platformDifficulty": "Unrated"
+      },
+      "465A-inc-arg": {
+        "difficulty": "easy",
+        "platformDifficulty": "900",
+        "language": "C++",
+        "465A-inc-arg.cpp": "synced",
+        "README.md": "synced"
       }
     }
   }
