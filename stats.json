@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 33,
+    "solved": 32,
     "easy": 6,
-    "medium": 19,
+    "medium": 18,
     "hard": 8,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -224,13 +224,6 @@
         "language": "C++",
         "1961-check-if-string-is-a-prefix-of-array.cpp": "synced",
         "README.md": "synced"
-      },
-      "2104-sum-of-subarray-ranges": {
-        "difficulty": "medium",
-        "platformDifficulty": "Medium",
-        "language": "C++",
-        "2104-sum-of-subarray-ranges.cpp": "synced",
-        "README.md": "synced"
       }
     }
   },
@@ -376,9 +369,9 @@
     }
   },
   "gfg": {
-    "solved": 21,
+    "solved": 22,
     "easy": 0,
-    "medium": 21,
+    "medium": 22,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -526,6 +519,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "shortest-path-from-source-to-destination.cpp": "synced",
+        "README.md": "synced"
+      },
+      "longest-common-substring": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "longest-common-substring.cpp": "synced",
         "README.md": "synced"
       }
     }
