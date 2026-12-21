@@ -242,8 +242,8 @@
     }
   },
   "codechef": {
-    "solved": 19,
-    "easy": 19,
+    "solved": 20,
+    "easy": 20,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -378,6 +378,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "BROKENPHONE-broken-phone.42": "synced",
+        "README.md": "synced"
+      },
+      "BUDGET_-monthly-budget": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "BUDGET_-monthly-budget.42": "synced",
         "README.md": "synced"
       }
     }
