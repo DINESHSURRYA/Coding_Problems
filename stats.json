@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "solved": 33,
+    "solved": 34,
     "easy": 6,
     "medium": 19,
-    "hard": 8,
+    "hard": 9,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
         "difficulty": "medium",
@@ -230,6 +230,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "2104-sum-of-subarray-ranges.cpp": "synced",
+        "README.md": "synced"
+      },
+      "2060-check-if-an-original-string-exists-given-two-encoded-strings": {
+        "difficulty": "hard",
+        "platformDifficulty": "Hard",
+        "language": "C++",
+        "2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp": "synced",
         "README.md": "synced"
       }
     }
