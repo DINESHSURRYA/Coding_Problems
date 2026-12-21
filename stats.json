@@ -553,9 +553,9 @@
   },
   "codeforces": {
     "solved": 50,
-    "easy": 3,
+    "easy": 11,
     "medium": 1,
-    "hard": 2,
+    "hard": 16,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -649,8 +649,8 @@
         "README.md": "synced"
       },
       "362D-fools-and-foolproof-roads": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
         "language": "C++",
         "362D-fools-and-foolproof-roads.cpp": "synced",
         "README.md": "synced"
@@ -677,8 +677,8 @@
         "README.md": "synced"
       },
       "369D-valera-and-fools": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
         "language": "C++",
         "369D-valera-and-fools.cpp": "synced",
         "README.md": "synced"
@@ -691,8 +691,8 @@
         "README.md": "synced"
       },
       "372C-watching-fireworks-is-fun": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
         "language": "C++",
         "372C-watching-fireworks-is-fun.cpp": "synced",
         "README.md": "synced"
@@ -707,13 +707,13 @@
       "592D-super-m": {
         "592D-super-m.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "unknown",
+        "difficulty": "hard",
         "language": "C++",
-        "platformDifficulty": "Unrated"
+        "platformDifficulty": "2200"
       },
       "507D-the-maths-lecture": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
         "language": "C++",
         "507D-the-maths-lecture.cpp": "synced",
         "README.md": "synced"
@@ -721,9 +721,9 @@
       "463E-caisa-and-tree": {
         "463E-caisa-and-tree.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "unknown",
+        "difficulty": "hard",
         "language": "C++",
-        "platformDifficulty": "Unrated"
+        "platformDifficulty": "2100"
       },
       "366C-dima-and-salad": {
         "difficulty": "unknown",
@@ -733,8 +733,8 @@
         "README.md": "synced"
       },
       "346C-number-transformation-ii": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
         "language": "C++",
         "346C-number-transformation-ii.cpp": "synced",
         "README.md": "synced"
@@ -747,15 +747,15 @@
         "README.md": "synced"
       },
       "388B-fox-and-minimal-path": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "1900",
         "language": "C++",
         "388B-fox-and-minimal-path.cpp": "synced",
         "README.md": "synced"
       },
       "208E-blood-cousins": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
         "language": "C++",
         "208E-blood-cousins.cpp": "synced",
         "README.md": "synced"
@@ -768,8 +768,8 @@
         "README.md": "synced"
       },
       "466E-information-graph": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
         "language": "C++",
         "466E-information-graph.cpp": "synced",
         "README.md": "synced"
@@ -782,36 +782,36 @@
         "README.md": "synced"
       },
       "301D-yaroslav-and-divisors": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
         "language": "C++",
         "301D-yaroslav-and-divisors.cpp": "synced",
         "README.md": "synced"
       },
       "294E-shaass-the-great": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2300",
         "language": "C++",
         "294E-shaass-the-great.cpp": "synced",
         "README.md": "synced"
       },
       "375D-tree-and-queries": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2400",
         "language": "C++",
         "375D-tree-and-queries.cpp": "synced",
         "README.md": "synced"
       },
       "342E-xenia-and-tree": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "hard",
+        "platformDifficulty": "2400",
         "language": "C++",
         "342E-xenia-and-tree.cpp": "synced",
         "README.md": "synced"
       },
       "71A-way-too-long-words": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "800",
         "language": "C++",
         "71A-way-too-long-words.cpp": "synced",
         "README.md": "synced"
@@ -819,41 +819,41 @@
       "443A-anton-and-letters": {
         "443A-anton-and-letters.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "unknown",
+        "difficulty": "easy",
         "language": "C++",
-        "platformDifficulty": "Unrated"
+        "platformDifficulty": "800"
       },
       "381A-sereja-and-dima": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "800",
         "language": "C++",
         "381A-sereja-and-dima.cpp": "synced",
         "README.md": "synced"
       },
       "405A-gravity-flip": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "900",
         "language": "C++",
         "405A-gravity-flip.cpp": "synced",
         "README.md": "synced"
       },
       "454A-little-pony-and-crystal-mine": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "800",
         "language": "C++",
         "454A-little-pony-and-crystal-mine.cpp": "synced",
         "README.md": "synced"
       },
       "510A-fox-and-snake": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "800",
         "language": "C++",
         "510A-fox-and-snake.cpp": "synced",
         "README.md": "synced"
       },
       "469A-i-wanna-be-the-guy": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "800",
         "language": "C++",
         "469A-i-wanna-be-the-guy.cpp": "synced",
         "README.md": "synced"
@@ -866,8 +866,8 @@
         "README.md": "synced"
       },
       "483A-counterexample": {
-        "difficulty": "easy",
-        "platformDifficulty": "1100",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "483A-counterexample.cpp": "synced",
         "README.md": "synced"
@@ -880,8 +880,8 @@
         "README.md": "synced"
       },
       "463A-caisa-and-sugar": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "1200",
         "language": "C++",
         "463A-caisa-and-sugar.cpp": "synced",
         "README.md": "synced"
@@ -896,9 +896,9 @@
       "479A-expression": {
         "479A-expression.cpp": "synced",
         "README.md": "synced",
-        "difficulty": "unknown",
+        "difficulty": "easy",
         "language": "C++",
-        "platformDifficulty": "Unrated"
+        "platformDifficulty": "1000"
       },
       "465A-inc-arg": {
         "difficulty": "easy",
