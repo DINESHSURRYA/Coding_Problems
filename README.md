@@ -22,6 +22,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 | [smallest-subarray-sum-greater-than-x](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/smallest-subarray-sum-greater-than-x) |
+## Arithmetic
+|  |
+| ------- |
+| [BUDGET_-monthly-budget](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/BUDGET_-monthly-budget) |
 ## Arrays
 |  |
 | ------- |
@@ -52,6 +56,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Basic Math
 |  |
 | ------- |
+| [BUDGET_-monthly-budget](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/BUDGET_-monthly-budget) |
 | [CARTRIP-car-trip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CARTRIP-car-trip) |
 | [CWIREFRAME-chef-and-wire-frames](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CWIREFRAME-chef-and-wire-frames) |
 | [MAXIMUMSUBS-maximum-submissions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/MAXIMUMSUBS-maximum-submissions) |
@@ -387,6 +392,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3360-stone-removal-game](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/3411-maximum-subarray-with-equal-products) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [BUDGET_-monthly-budget](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/BUDGET_-monthly-budget) |
 | [CARTRIP-car-trip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CARTRIP-car-trip) |
 | [character-at-position-in-infinite-string](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/character-at-position-in-infinite-string) |
 | [CWIREFRAME-chef-and-wire-frames](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CWIREFRAME-chef-and-wire-frames) |
