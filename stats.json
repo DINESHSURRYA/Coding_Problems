@@ -566,9 +566,9 @@
     }
   },
   "codeforces": {
-    "solved": 50,
+    "solved": 51,
     "easy": 9,
-    "medium": 1,
+    "medium": 2,
     "hard": 16,
     "shas": {
       "486E-lis-of-sequence": {
@@ -919,6 +919,13 @@
         "platformDifficulty": "Unrated",
         "language": "C++",
         "465A-inc-arg.cpp": "synced",
+        "README.md": "synced"
+      },
+      "479B-towers": {
+        "difficulty": "medium",
+        "platformDifficulty": "1400",
+        "language": "C++",
+        "479B-towers.cpp": "synced",
         "README.md": "synced"
       }
     }
