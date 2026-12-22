@@ -249,8 +249,8 @@
     }
   },
   "codechef": {
-    "solved": 20,
-    "easy": 20,
+    "solved": 21,
+    "easy": 21,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -392,6 +392,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "BUDGET_-monthly-budget.42": "synced",
+        "README.md": "synced"
+      },
+      "CREDSCORE-credit-score": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "CREDSCORE-credit-score.42": "synced",
         "README.md": "synced"
       }
     }
