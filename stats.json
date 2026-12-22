@@ -566,10 +566,10 @@
     }
   },
   "codeforces": {
-    "solved": 51,
+    "solved": 52,
     "easy": 9,
     "medium": 2,
-    "hard": 16,
+    "hard": 17,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -922,10 +922,17 @@
         "README.md": "synced"
       },
       "479B-towers": {
-        "difficulty": "medium",
-        "platformDifficulty": "1400",
-        "language": "C++",
         "479B-towers.cpp": "synced",
+        "README.md": "synced",
+        "difficulty": "medium",
+        "language": "C++",
+        "platformDifficulty": "1400"
+      },
+      "496D-tennis-game": {
+        "difficulty": "hard",
+        "platformDifficulty": "1900",
+        "language": "C++",
+        "496D-tennis-game.cpp": "synced",
         "README.md": "synced"
       }
     }
