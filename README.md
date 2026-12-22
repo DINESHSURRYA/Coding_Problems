@@ -84,6 +84,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [208E-blood-cousins](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/208E-blood-cousins) |
 | [369E-valera-and-queries](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369E-valera-and-queries) |
+| [496D-tennis-game](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/496D-tennis-game) |
 ## Binary Search
 |  |
 | ------- |
