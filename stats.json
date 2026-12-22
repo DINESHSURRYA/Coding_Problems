@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 34,
-    "easy": 6,
+    "solved": 35,
+    "easy": 7,
     "medium": 19,
     "hard": 9,
     "shas": {
@@ -237,6 +237,13 @@
         "platformDifficulty": "Hard",
         "language": "C++",
         "2060-check-if-an-original-string-exists-given-two-encoded-strings.cpp": "synced",
+        "README.md": "synced"
+      },
+      "3545-minimum-deletions-for-at-most-k-distinct-characters": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp": "synced",
         "README.md": "synced"
       }
     }
