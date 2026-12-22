@@ -567,7 +567,7 @@
   },
   "codeforces": {
     "solved": 50,
-    "easy": 10,
+    "easy": 9,
     "medium": 1,
     "hard": 16,
     "shas": {
@@ -873,8 +873,8 @@
         "README.md": "synced"
       },
       "460A-vasya-and-socks": {
-        "difficulty": "easy",
-        "platformDifficulty": "900",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "460A-vasya-and-socks.cpp": "synced",
         "README.md": "synced"
