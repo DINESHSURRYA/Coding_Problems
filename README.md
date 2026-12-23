@@ -361,6 +361,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
+| [433C-ryoukos-memory-note](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1800/433C-ryoukos-memory-note) |
 | [454A-little-pony-and-crystal-mine](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/454A-little-pony-and-crystal-mine) |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [463A-caisa-and-sugar](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1200/463A-caisa-and-sugar) |
@@ -401,6 +402,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [346C-number-transformation-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/346C-number-transformation-ii) |
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
+| [433C-ryoukos-memory-note](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1800/433C-ryoukos-memory-note) |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [479A-expression](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1000/479A-expression) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
@@ -528,6 +530,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
+| [433C-ryoukos-memory-note](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1800/433C-ryoukos-memory-note) |
 | [479B-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1400/479B-towers) |
 ## Stack
 |  |
