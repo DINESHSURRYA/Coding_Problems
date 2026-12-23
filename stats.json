@@ -411,9 +411,9 @@
     }
   },
   "gfg": {
-    "solved": 22,
+    "solved": 23,
     "easy": 0,
-    "medium": 22,
+    "medium": 23,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -568,6 +568,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "original-array-from-prefix-sums.cpp": "synced",
+        "README.md": "synced"
+      },
+      "largest-permutation-with-corner-insertions": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "largest-permutation-with-corner-insertions.cpp": "synced",
         "README.md": "synced"
       }
     }
