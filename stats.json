@@ -256,8 +256,8 @@
     }
   },
   "codechef": {
-    "solved": 21,
-    "easy": 21,
+    "solved": 22,
+    "easy": 22,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -406,6 +406,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "CREDSCORE-credit-score.42": "synced",
+        "README.md": "synced"
+      },
+      "FLOW004-first-and-last-digit": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "FLOW004-first-and-last-digit.42": "synced",
         "README.md": "synced"
       }
     }
