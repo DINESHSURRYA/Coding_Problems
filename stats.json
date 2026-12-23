@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "solved": 35,
+    "solved": 36,
     "easy": 7,
     "medium": 19,
-    "hard": 9,
+    "hard": 10,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
         "difficulty": "medium",
@@ -244,6 +244,13 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "3545-minimum-deletions-for-at-most-k-distinct-characters.cpp": "synced",
+        "README.md": "synced"
+      },
+      "2262-total-appeal-of-a-string": {
+        "difficulty": "hard",
+        "platformDifficulty": "Hard",
+        "language": "C++",
+        "2262-total-appeal-of-a-string.cpp": "synced",
         "README.md": "synced"
       }
     }
