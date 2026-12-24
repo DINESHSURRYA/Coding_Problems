@@ -601,9 +601,9 @@
     }
   },
   "codeforces": {
-    "solved": 53,
+    "solved": 54,
     "easy": 9,
-    "medium": 3,
+    "medium": 4,
     "hard": 17,
     "shas": {
       "486E-lis-of-sequence": {
@@ -975,6 +975,13 @@
         "platformDifficulty": "1800",
         "language": "C++",
         "433C-ryoukos-memory-note.cpp": "synced",
+        "README.md": "synced"
+      },
+      "356A-knight-tournament": {
+        "difficulty": "medium",
+        "platformDifficulty": "1500",
+        "language": "C++",
+        "356A-knight-tournament.cpp": "synced",
         "README.md": "synced"
       }
     }
