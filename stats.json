@@ -263,8 +263,8 @@
     }
   },
   "codechef": {
-    "solved": 22,
-    "easy": 22,
+    "solved": 23,
+    "easy": 23,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -420,6 +420,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "FLOW004-first-and-last-digit.42": "synced",
+        "README.md": "synced"
+      },
+      "INTEST-enormous-input-test": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "INTEST-enormous-input-test.42": "synced",
         "README.md": "synced"
       }
     }
