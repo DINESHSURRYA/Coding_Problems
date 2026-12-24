@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 36,
+    "solved": 37,
     "easy": 7,
-    "medium": 19,
+    "medium": 20,
     "hard": 10,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -251,6 +251,13 @@
         "platformDifficulty": "Hard",
         "language": "C++",
         "2262-total-appeal-of-a-string.cpp": "synced",
+        "README.md": "synced"
+      },
+      "0319-bulb-switcher": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "0319-bulb-switcher.cpp": "synced",
         "README.md": "synced"
       }
     }
