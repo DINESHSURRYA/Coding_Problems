@@ -623,7 +623,7 @@
   },
   "codeforces": {
     "solved": 54,
-    "easy": 3,
+    "easy": 4,
     "medium": 3,
     "hard": 3,
     "shas": {
@@ -943,8 +943,8 @@
         "README.md": "synced"
       },
       "466A-cheap-travel": {
-        "difficulty": "unknown",
-        "platformDifficulty": "Unrated",
+        "difficulty": "easy",
+        "platformDifficulty": "1200",
         "language": "C++",
         "466A-cheap-travel.cpp": "synced",
         "README.md": "synced"
