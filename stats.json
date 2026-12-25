@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 37,
+    "solved": 38,
     "easy": 7,
-    "medium": 20,
+    "medium": 21,
     "hard": 10,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -258,6 +258,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "0319-bulb-switcher.cpp": "synced",
+        "README.md": "synced"
+      },
+      "0672-bulb-switcher-ii": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "Java",
+        "0672-bulb-switcher-ii.java": "synced",
         "README.md": "synced"
       }
     }

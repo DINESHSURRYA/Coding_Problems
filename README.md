@@ -104,6 +104,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [xor-of-number-range](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/xor-of-number-range) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/Java/Medium/0672-bulb-switcher-ii) |
 ## bitmasks
 |  |
 | ------- |
@@ -115,6 +119,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/Java/Medium/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1992-find-all-groups-of-farmland) |
@@ -179,6 +184,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [0129-sum-root-to-leaf-numbers](https://github.com/DINESHSURRYA/LeetCode/tree/main/Medium/0129-sum-root-to-leaf-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/Java/Medium/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1992-find-all-groups-of-farmland) |
@@ -416,6 +422,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/Java/Medium/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/3360-stone-removal-game) |
