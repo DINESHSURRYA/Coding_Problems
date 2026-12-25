@@ -439,9 +439,9 @@
     }
   },
   "gfg": {
-    "solved": 23,
+    "solved": 25,
     "easy": 0,
-    "medium": 23,
+    "medium": 25,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -603,6 +603,20 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "largest-permutation-with-corner-insertions.cpp": "synced",
+        "README.md": "synced"
+      },
+      "longest-common-substring": {
+        "README.md": "synced",
+        "difficulty": "medium",
+        "language": "C++",
+        "longest-common-substring.cpp": "synced",
+        "platformDifficulty": "Medium"
+      },
+      "nth-term-of-product-sequence": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "nth-term-of-product-sequence.cpp": "synced",
         "README.md": "synced"
       }
     }
