@@ -1,0 +1,1 @@
+<h2><a href="https://codeforces.com/contest/433/problem/C">433C. Ryouko's Memory Note</a></h2><h3>Difficulty: Unrated</h3><hr><p>Solved on <a href="https://codeforces.com/contest/433/problem/C">Codeforces</a>.</p>
