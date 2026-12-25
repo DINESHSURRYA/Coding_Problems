@@ -52,7 +52,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3947-maximum-number-of-items-from-sale-ii) |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
 | [longest-subarray-sum-divisible-by-k](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-subarray-sum-divisible-by-k) |
-| [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
 | [original-array-from-prefix-sums](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/original-array-from-prefix-sums) |
 | [smallest-subarray-sum-greater-than-x](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/smallest-subarray-sum-greater-than-x) |
 | [sort-in-specific-order](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/sort-in-specific-order) |
@@ -194,7 +193,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
-| [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
 ## Design
 |  |
 | ------- |
@@ -263,7 +261,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3946-maximum-number-of-items-from-sale-i) |
-| [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
 ## Enumeration
 |  |
 | ------- |
@@ -450,10 +447,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [longest-subarray-sum-divisible-by-k](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-subarray-sum-divisible-by-k) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 | [sort-in-specific-order](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/sort-in-specific-order) |
-## Modular Arithmetic
-|  |
-| ------- |
-| [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -533,7 +526,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## sliding-window
 |  |
 | ------- |
-| [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
 | [smallest-subarray-sum-greater-than-x](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/smallest-subarray-sum-greater-than-x) |
 ## Snapdeal
 |  |
