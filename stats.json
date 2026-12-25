@@ -624,7 +624,7 @@
   "codeforces": {
     "solved": 54,
     "easy": 4,
-    "medium": 3,
+    "medium": 2,
     "hard": 3,
     "shas": {
       "486E-lis-of-sequence": {
@@ -999,8 +999,8 @@
         "README.md": "synced"
       },
       "356A-knight-tournament": {
-        "difficulty": "medium",
-        "platformDifficulty": "1500",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "356A-knight-tournament.cpp": "synced",
         "README.md": "synced"
