@@ -140,6 +140,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
+## combinatorics
+|  |
+| ------- |
+| [414C-mashmokh-and-reverse-operation](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/414C-mashmokh-and-reverse-operation) |
 ## Combinatorics
 |  |
 | ------- |
@@ -233,6 +237,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [342E-xenia-and-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2400/342E-xenia-and-tree) |
+| [414C-mashmokh-and-reverse-operation](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/414C-mashmokh-and-reverse-operation) |
 ## dp
 |  |
 | ------- |
