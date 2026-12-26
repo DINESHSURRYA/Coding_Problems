@@ -53,6 +53,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3947-maximum-number-of-items-from-sale-ii) |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
 | [longest-subarray-sum-divisible-by-k](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-subarray-sum-divisible-by-k) |
+| [minimum-deques-to-sort-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-deques-to-sort-array) |
 | [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
 | [original-array-from-prefix-sums](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/original-array-from-prefix-sums) |
 | [smallest-subarray-sum-greater-than-x](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/smallest-subarray-sum-greater-than-x) |
@@ -199,6 +200,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
+| [minimum-deques-to-sort-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-deques-to-sort-array) |
 | [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
 ## Design
 |  |
@@ -355,6 +357,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3947-maximum-number-of-items-from-sale-ii) |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
+| [minimum-deques-to-sort-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-deques-to-sort-array) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 ## Hash Function
 |  |
@@ -556,6 +559,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3947-maximum-number-of-items-from-sale-ii) |
+| [minimum-deques-to-sort-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-deques-to-sort-array) |
 | [sort-in-specific-order](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/sort-in-specific-order) |
 ## sortings
 |  |

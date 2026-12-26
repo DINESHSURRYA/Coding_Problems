@@ -446,9 +446,9 @@
     }
   },
   "gfg": {
-    "solved": 25,
+    "solved": 26,
     "easy": 0,
-    "medium": 25,
+    "medium": 26,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -624,6 +624,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "nth-term-of-product-sequence.cpp": "synced",
+        "README.md": "synced"
+      },
+      "minimum-deques-to-sort-array": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "minimum-deques-to-sort-array.cpp": "synced",
         "README.md": "synced"
       }
     }
