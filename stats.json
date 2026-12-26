@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 38,
-    "easy": 7,
+    "solved": 39,
+    "easy": 8,
     "medium": 21,
     "hard": 10,
     "shas": {
@@ -265,6 +265,13 @@
         "platformDifficulty": "Medium",
         "language": "Java",
         "0672-bulb-switcher-ii.java": "synced",
+        "README.md": "synced"
+      },
+      "3842-toggle-light-bulbs": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "3842-toggle-light-bulbs.cpp": "synced",
         "README.md": "synced"
       }
     }
