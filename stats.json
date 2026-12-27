@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 39,
-    "easy": 8,
+    "solved": 40,
+    "easy": 9,
     "medium": 21,
     "hard": 10,
     "shas": {
@@ -272,6 +272,13 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "3842-toggle-light-bulbs.cpp": "synced",
+        "README.md": "synced"
+      },
+      "3894-traffic-signal-color": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "3894-traffic-signal-color.cpp": "synced",
         "README.md": "synced"
       }
     }
