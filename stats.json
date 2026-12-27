@@ -653,7 +653,7 @@
     "solved": 55,
     "easy": 9,
     "medium": 4,
-    "hard": 18,
+    "hard": 17,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -1034,8 +1034,8 @@
         "README.md": "synced"
       },
       "414C-mashmokh-and-reverse-operation": {
-        "difficulty": "hard",
-        "platformDifficulty": "2100",
+        "difficulty": "unknown",
+        "platformDifficulty": "Unrated",
         "language": "C++",
         "414C-mashmokh-and-reverse-operation.cpp": "synced",
         "README.md": "synced"
