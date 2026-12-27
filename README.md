@@ -16,6 +16,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
+| [lexicographically-largest-bitonic-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/lexicographically-largest-bitonic-sequence) |
 | [SIXFRIENDS-six-friends](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/SIXFRIENDS-six-friends) |
 ## Amazon
 |  |
@@ -52,6 +53,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3947-maximum-number-of-items-from-sale-ii) |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
+| [lexicographically-largest-bitonic-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/lexicographically-largest-bitonic-sequence) |
 | [longest-subarray-sum-divisible-by-k](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-subarray-sum-divisible-by-k) |
 | [minimum-deques-to-sort-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-deques-to-sort-array) |
 | [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
@@ -357,6 +359,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3947-maximum-number-of-items-from-sale-ii) |
 | [largest-permutation-with-corner-insertions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/largest-permutation-with-corner-insertions) |
+| [lexicographically-largest-bitonic-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/lexicographically-largest-bitonic-sequence) |
 | [minimum-deques-to-sort-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-deques-to-sort-array) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
 ## Hash Function
@@ -446,6 +449,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [CARTRIP-car-trip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CARTRIP-car-trip) |
 | [character-at-position-in-infinite-string](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/character-at-position-in-infinite-string) |
 | [CWIREFRAME-chef-and-wire-frames](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CWIREFRAME-chef-and-wire-frames) |
+| [lexicographically-largest-bitonic-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/lexicographically-largest-bitonic-sequence) |
 | [MAXIMUMSUBS-maximum-submissions](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/MAXIMUMSUBS-maximum-submissions) |
 | [MINCOINSREQ-minimum-coins](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/C%2B%2B/0-500/MINCOINSREQ-minimum-coins) |
 | [SIXFRIENDS-six-friends](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/SIXFRIENDS-six-friends) |

@@ -453,9 +453,9 @@
     }
   },
   "gfg": {
-    "solved": 26,
+    "solved": 27,
     "easy": 0,
-    "medium": 26,
+    "medium": 27,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -638,6 +638,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "minimum-deques-to-sort-array.cpp": "synced",
+        "README.md": "synced"
+      },
+      "lexicographically-largest-bitonic-sequence": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "lexicographically-largest-bitonic-sequence.cpp": "synced",
         "README.md": "synced"
       }
     }
