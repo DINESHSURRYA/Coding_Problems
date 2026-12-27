@@ -117,6 +117,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
+| [425B-sereja-and-table](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/425B-sereja-and-table) |
 ## Brainteaser
 |  |
 | ------- |
@@ -348,6 +349,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
 | [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
+| [425B-sereja-and-table](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/425B-sereja-and-table) |
 | [469A-i-wanna-be-the-guy](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/469A-i-wanna-be-the-guy) |
 | [479B-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1400/479B-towers) |
 ## Greedy
