@@ -284,8 +284,8 @@
     }
   },
   "codechef": {
-    "solved": 23,
-    "easy": 23,
+    "solved": 24,
+    "easy": 24,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -448,6 +448,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "INTEST-enormous-input-test.42": "synced",
+        "README.md": "synced"
+      },
+      "INSURANCE": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "INSURANCE.42": "synced",
         "README.md": "synced"
       }
     }
