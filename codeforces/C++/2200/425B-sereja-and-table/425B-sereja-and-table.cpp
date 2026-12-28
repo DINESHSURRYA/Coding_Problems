@@ -3,157 +3,89 @@ using namespace std;
 
 #define FAST ios::sync_with_stdio(false); cin.tie(nullptr);
 
-int n, m, k;
-int a[105][105];
+const int INF = 1e9;
 
-set<int> bad;
-unordered_set<string> seen[11];
+int n, m;
+vector<int> adj[3005];
+int dist[4][3005];
 
-bool check(int i, int j) {
-    int cnt = a[i][j] + a[i + 1][j]
-            + a[i][j + 1] + a[i + 1][j + 1];
+void bfs(int src, int id) {
+    fill(dist[id], dist[id] + n + 1, INF);
 
-    return cnt == 1 || cnt == 3;
-}
+    queue<int> q;
+    q.push(src);
+    dist[id][src] = 0;
 
-vector<int> affected(int x, int y) {
-    vector<int> v;
+    while (!q.empty()) {
+        int u = q.front();
+        q.pop();
 
-    for (int i = max(1, x - 1); i <= min(n - 1, x); i++) {
-        for (int j = max(1, y - 1); j <= min(m - 1, y); j++) {
-            v.push_back((i - 1) * (m - 1) + j - 1);
+        for (int v : adj[u]) {
+            if (dist[id][v] == INF) {
+                dist[id][v] = dist[id][u] + 1;
+                q.push(v);
+            }
         }
     }
-
-    return v;
-}
-
-int getCell(int id, int pos) {
-    int i = id / (m - 1) + 1;
-    int j = id % (m - 1) + 1;
-
-    if (pos == 0) return i * 105 + j;
-    if (pos == 1) return (i + 1) * 105 + j;
-    if (pos == 2) return i * 105 + j + 1;
-
-    return (i + 1) * 105 + j + 1;
-}
-
-string makeKey(vector<int>& changed) {
-    vector<int> v = changed;
-    sort(v.begin(), v.end());
-
-    string s;
-
-    for (int x : v) {
-        s += char(x & 255);
-        s += char(x >> 8);
-    }
-
-    return s;
-}
-
-bool dfs(int depth, int limit, vector<int>& changed) {
-    if (bad.empty()) return true;
-
-    if (depth == limit) return false;
-
-    string key = makeKey(changed);
-
-    if (seen[depth].count(key)) return false;
-    seen[depth].insert(key);
-
-    int id = *bad.begin();
-
-    int cells[4] = {
-        getCell(id, 0),
-        getCell(id, 1),
-        getCell(id, 2),
-        getCell(id, 3)
-    };
-
-    for (int p = 0; p < 4; p++) {
-        int x = cells[p] / 105;
-        int y = cells[p] % 105;
-
-        int cellId = (x - 1) * m + y - 1;
-
-        if (find(changed.begin(), changed.end(), cellId)
-            != changed.end())
-            continue;
-
-        vector<int> v = affected(x, y);
-
-        for (int z : v) {
-            bad.erase(z);
-        }
-
-        a[x][y] ^= 1;
-        changed.push_back(cellId);
-
-        for (int z : v) {
-            int i = z / (m - 1) + 1;
-            int j = z % (m - 1) + 1;
-
-            if (check(i, j)) bad.insert(z);
-        }
-
-        if (dfs(depth + 1, limit, changed))
-            return true;
-
-        changed.pop_back();
-        a[x][y] ^= 1;
-
-        for (int z : v) bad.erase(z);
-
-        for (int z : v) {
-            int i = z / (m - 1) + 1;
-            int j = z % (m - 1) + 1;
-
-            if (check(i, j)) bad.insert(z);
-        }
-    }
-
-    return false;
 }
 
 int main() {
     FAST
 
-    cin >> n >> m >> k;
+    cin >> n >> m;
 
-    for (int i = 1; i <= n; i++) {
-        for (int j = 1; j <= m; j++) {
-            cin >> a[i][j];
-        }
+    for (int i = 0; i < m; i++) {
+        int u, v;
+        cin >> u >> v;
+
+        adj[u].push_back(v);
+        adj[v].push_back(u);
     }
 
-    for (int i = 1; i < n; i++) {
-        for (int j = 1; j < m; j++) {
-            if (check(i, j)) {
-                bad.insert((i - 1) * (m - 1) + j - 1);
+    int s1, t1, l1;
+    int s2, t2, l2;
+
+    cin >> s1 >> t1 >> l1;
+    cin >> s2 >> t2 >> l2;
+
+    bfs(s1, 0);
+    bfs(t1, 1);
+    bfs(s2, 2);
+    bfs(t2, 3);
+
+    if (dist[0][t1] > l1 || dist[2][t2] > l2) {
+        cout << -1 << '\n';
+        return 0;
+    }
+
+    int ans = dist[0][t1] + dist[2][t2];
+
+    for (int i = 1; i <= n; i++) {
+        for (int j = 1; j <= n; j++) {
+
+            int d1 = dist[0][i] + dist[1][j];
+            int d2 = dist[2][i] + dist[3][j];
+            int d3 = dist[0][i] + dist[2][j] + dist[1][j];
+
+            if (d1 <= l1 && d2 <= l2) {
+                ans = min(ans,
+                    dist[0][i] + dist[2][i] +
+                    dist[1][j] +
+                    min(dist[3][j], dist[3][i]));
+            }
+
+            d1 = dist[0][i] + dist[2][j] + dist[1][j];
+            d2 = dist[2][i] + dist[0][j] + dist[3][j];
+
+            if (d1 <= l1 && d2 <= l2) {
+                ans = min(ans,
+                    dist[0][i] + dist[2][j] +
+                    dist[1][j] + dist[3][i]);
             }
         }
     }
 
-    if (bad.empty()) {
-        cout << 0 << '\n';
-        return 0;
-    }
-
-    vector<int> changed;
-
-    for (int limit = 1; limit <= k; limit++) {
-        for (int i = 0; i <= limit; i++)
-            seen[i].clear();
-
-        if (dfs(0, limit, changed)) {
-            cout << limit << '\n';
-            return 0;
-        }
-    }
-
-    cout << -1 << '\n';
+    cout << m - ans << '\n';
 
     return 0;
 }

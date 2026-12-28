@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 41,
+    "solved": 40,
     "easy": 9,
-    "medium": 22,
+    "medium": 21,
     "hard": 10,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -279,13 +279,6 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "3894-traffic-signal-color.cpp": "synced",
-        "README.md": "synced"
-      },
-      "3964-minimum-lights-to-illuminate-a-road": {
-        "difficulty": "medium",
-        "platformDifficulty": "Medium",
-        "language": "C++",
-        "3964-minimum-lights-to-illuminate-a-road.cpp": "synced",
         "README.md": "synced"
       }
     }
@@ -657,10 +650,10 @@
     }
   },
   "codeforces": {
-    "solved": 55,
+    "solved": 56,
     "easy": 9,
     "medium": 4,
-    "hard": 17,
+    "hard": 18,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -1045,6 +1038,13 @@
         "platformDifficulty": "Unrated",
         "language": "C++",
         "414C-mashmokh-and-reverse-operation.cpp": "synced",
+        "README.md": "synced"
+      },
+      "425B-sereja-and-table": {
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
+        "language": "C++",
+        "425B-sereja-and-table.cpp": "synced",
         "README.md": "synced"
       }
     }
