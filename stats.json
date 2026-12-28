@@ -1,8 +1,8 @@
 {
   "leetcode": {
-    "solved": 40,
+    "solved": 41,
     "easy": 9,
-    "medium": 21,
+    "medium": 22,
     "hard": 10,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
@@ -279,6 +279,13 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "3894-traffic-signal-color.cpp": "synced",
+        "README.md": "synced"
+      },
+      "3964-minimum-lights-to-illuminate-a-road": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "3964-minimum-lights-to-illuminate-a-road.cpp": "synced",
         "README.md": "synced"
       }
     }
