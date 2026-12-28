@@ -284,8 +284,8 @@
     }
   },
   "codechef": {
-    "solved": 24,
-    "easy": 24,
+    "solved": 23,
+    "easy": 23,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -448,13 +448,6 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "INTEST-enormous-input-test.42": "synced",
-        "README.md": "synced"
-      },
-      "INSURANCE": {
-        "difficulty": "easy",
-        "platformDifficulty": "0-500",
-        "language": "42",
-        "INSURANCE.42": "synced",
         "README.md": "synced"
       }
     }
@@ -657,10 +650,10 @@
     }
   },
   "codeforces": {
-    "solved": 56,
+    "solved": 57,
     "easy": 9,
     "medium": 4,
-    "hard": 18,
+    "hard": 19,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -1052,6 +1045,13 @@
         "platformDifficulty": "2200",
         "language": "C++",
         "425B-sereja-and-table.cpp": "synced",
+        "README.md": "synced"
+      },
+      "543B-destroying-roads": {
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
+        "language": "C++",
+        "543B-destroying-roads.cpp": "synced",
         "README.md": "synced"
       }
     }

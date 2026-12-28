@@ -162,6 +162,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [479B-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1400/479B-towers) |
+| [543B-destroying-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/543B-destroying-roads) |
 ## Count Possible Paths Two Vertices
 |  |
 | ------- |
@@ -338,6 +339,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [369D-valera-and-fools](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369D-valera-and-fools) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [466E-information-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/466E-information-graph) |
+| [543B-destroying-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/543B-destroying-roads) |
 ## Greatest Common Divisor
 |  |
 | ------- |
@@ -537,6 +539,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [369D-valera-and-fools](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369D-valera-and-fools) |
+| [543B-destroying-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/543B-destroying-roads) |
 ## Simulation
 |  |
 | ------- |
