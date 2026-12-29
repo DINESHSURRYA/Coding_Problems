@@ -1,9 +1,9 @@
 {
   "leetcode": {
-    "solved": 40,
+    "solved": 42,
     "easy": 9,
-    "medium": 21,
-    "hard": 10,
+    "medium": 22,
+    "hard": 11,
     "shas": {
       "0129-sum-root-to-leaf-numbers": {
         "difficulty": "medium",
@@ -279,6 +279,20 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "3894-traffic-signal-color.cpp": "synced",
+        "README.md": "synced"
+      },
+      "3964-minimum-lights-to-illuminate-a-road": {
+        "3964-minimum-lights-to-illuminate-a-road.cpp": "synced",
+        "README.md": "synced",
+        "difficulty": "medium",
+        "language": "C++",
+        "platformDifficulty": "Medium"
+      },
+      "3530-maximum-profit-from-valid-topological-order-in-dag": {
+        "difficulty": "hard",
+        "platformDifficulty": "Hard",
+        "language": "C++",
+        "3530-maximum-profit-from-valid-topological-order-in-dag.cpp": "synced",
         "README.md": "synced"
       }
     }
