@@ -180,7 +180,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## DA / Data Science & AI
 |  |
 | ------- |
-| [minimum-subsets-with-distinct](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-subsets-with-distinct) |
 | [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## Data Stream
 |  |
@@ -221,7 +220,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Development
 |  |
 | ------- |
-| [minimum-subsets-with-distinct](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-subsets-with-distinct) |
 | [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## DFS
 |  |
@@ -264,7 +262,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## DSA / Placements
 |  |
 | ------- |
-| [minimum-subsets-with-distinct](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-subsets-with-distinct) |
 | [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## dsu
 |  |
@@ -315,7 +312,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## GATE Prep
 |  |
 | ------- |
-| [minimum-subsets-with-distinct](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-subsets-with-distinct) |
 | [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
 ## Goldman Sachs
 |  |
