@@ -678,10 +678,10 @@
     }
   },
   "codeforces": {
-    "solved": 57,
+    "solved": 58,
     "easy": 9,
     "medium": 4,
-    "hard": 19,
+    "hard": 20,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -1080,6 +1080,13 @@
         "platformDifficulty": "2100",
         "language": "C++",
         "543B-destroying-roads.cpp": "synced",
+        "README.md": "synced"
+      },
+      "464B-restore-cube": {
+        "difficulty": "hard",
+        "platformDifficulty": "2000",
+        "language": "C++",
+        "464B-restore-cube.cpp": "synced",
         "README.md": "synced"
       }
     }

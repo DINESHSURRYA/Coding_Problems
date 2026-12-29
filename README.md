@@ -140,6 +140,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [463A-caisa-and-sugar](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1200/463A-caisa-and-sugar) |
+| [464B-restore-cube](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2000/464B-restore-cube) |
 | [479A-expression](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1000/479A-expression) |
 | [479B-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1400/479B-towers) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
@@ -313,6 +314,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [shortest-path-from-source-to-destination](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-from-source-to-destination) |
+## geometry
+|  |
+| ------- |
+| [464B-restore-cube](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2000/464B-restore-cube) |
 ## Goldman Sachs
 |  |
 | ------- |
