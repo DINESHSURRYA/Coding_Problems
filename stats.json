@@ -692,10 +692,10 @@
     }
   },
   "codeforces": {
-    "solved": 58,
+    "solved": 59,
     "easy": 9,
     "medium": 4,
-    "hard": 20,
+    "hard": 21,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -1101,6 +1101,13 @@
         "platformDifficulty": "2000",
         "language": "C++",
         "464B-restore-cube.cpp": "synced",
+        "README.md": "synced"
+      },
+      "229D-towers": {
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
+        "language": "C++",
+        "229D-towers.cpp": "synced",
         "README.md": "synced"
       }
     }

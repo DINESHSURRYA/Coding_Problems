@@ -257,6 +257,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## dp
 |  |
 | ------- |
+| [229D-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/229D-towers) |
 | [294E-shaass-the-great](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2300/294E-shaass-the-great) |
 | [369D-valera-and-fools](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369D-valera-and-fools) |
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
@@ -362,6 +363,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## greedy
 |  |
 | ------- |
+| [229D-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/229D-towers) |
 | [346C-number-transformation-ii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/346C-number-transformation-ii) |
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
 | [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
@@ -667,6 +669,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## two pointers
 |  |
 | ------- |
+| [229D-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/229D-towers) |
 | [381A-sereja-and-dima](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/381A-sereja-and-dima) |
 ## Two Pointers
 |  |
