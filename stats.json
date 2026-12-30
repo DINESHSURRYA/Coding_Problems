@@ -305,8 +305,8 @@
     }
   },
   "codechef": {
-    "solved": 25,
-    "easy": 25,
+    "solved": 26,
+    "easy": 26,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -483,6 +483,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "AIRLINES-codechef-airlines.42": "synced",
+        "README.md": "synced"
+      },
+      "INCRIQ-increase-iq": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "INCRIQ-increase-iq.42": "synced",
         "README.md": "synced"
       }
     }
