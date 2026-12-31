@@ -74,6 +74,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Basic Programming Concepts
 |  |
 | ------- |
+| [BATTERYLOW-battery-low](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/BATTERYLOW-battery-low) |
 | [CARTRIP-car-trip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CARTRIP-car-trip) |
 | [CWIREFRAME-chef-and-wire-frames](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/CWIREFRAME-chef-and-wire-frames) |
 ## BFS
@@ -169,6 +170,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1201-ugly-number-iii) |
+## Conditional Statements
+|  |
+| ------- |
+| [BATTERYLOW-battery-low](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codechef/42/0-500/BATTERYLOW-battery-low) |
 ## Constructive
 |  |
 | ------- |
