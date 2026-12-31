@@ -509,9 +509,9 @@
     }
   },
   "gfg": {
-    "solved": 27,
+    "solved": 29,
     "easy": 0,
-    "medium": 27,
+    "medium": 29,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -701,6 +701,20 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "lexicographically-largest-bitonic-sequence.cpp": "synced",
+        "README.md": "synced"
+      },
+      "minimum-subsets-with-distinct": {
+        "README.md": "synced",
+        "difficulty": "medium",
+        "language": "C++",
+        "minimum-subsets-with-distinct.cpp": "synced",
+        "platformDifficulty": "Medium"
+      },
+      "initial-arrangement-of-cards": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "initial-arrangement-of-cards.cpp": "synced",
         "README.md": "synced"
       }
     }
