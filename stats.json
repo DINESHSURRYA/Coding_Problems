@@ -312,8 +312,8 @@
     }
   },
   "codechef": {
-    "solved": 26,
-    "easy": 26,
+    "solved": 27,
+    "easy": 27,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -497,6 +497,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "INCRIQ-increase-iq.42": "synced",
+        "README.md": "synced"
+      },
+      "BATTERYLOW-battery-low": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "BATTERYLOW-battery-low.42": "synced",
         "README.md": "synced"
       }
     }
