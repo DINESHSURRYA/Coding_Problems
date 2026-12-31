@@ -145,6 +145,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [479A-expression](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1000/479A-expression) |
 | [479B-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1400/479B-towers) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
+## Card Rotation 1
+|  |
+| ------- |
+| [initial-arrangement-of-cards](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/initial-arrangement-of-cards) |
 ## Check String Follows Anbn Pattern Not
 |  |
 | ------- |
@@ -153,6 +157,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
+## Combinatorial
+|  |
+| ------- |
+| [initial-arrangement-of-cards](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/initial-arrangement-of-cards) |
 ## combinatorics
 |  |
 | ------- |
@@ -517,6 +525,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [sort-in-specific-order](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/sort-in-specific-order) |
+## permutation
+|  |
+| ------- |
+| [initial-arrangement-of-cards](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/initial-arrangement-of-cards) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -528,6 +540,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Queue
 |  |
 | ------- |
+| [initial-arrangement-of-cards](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/initial-arrangement-of-cards) |
 | [shortest-path-with-at-most-k-nodes](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/shortest-path-with-at-most-k-nodes) |
 ## Recursion
 |  |
