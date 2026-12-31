@@ -182,6 +182,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
+| [441D-valera-and-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/441D-valera-and-swaps) |
 | [479B-towers](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1400/479B-towers) |
 | [543B-destroying-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/543B-destroying-roads) |
 ## Count Possible Paths Two Vertices
@@ -285,6 +286,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [356A-knight-tournament](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1500/356A-knight-tournament) |
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
+| [441D-valera-and-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/441D-valera-and-swaps) |
 | [466E-information-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/466E-information-graph) |
 ## Dynamic Programming
 |  |
@@ -368,6 +370,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [362D-fools-and-foolproof-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/362D-fools-and-foolproof-roads) |
 | [369D-valera-and-fools](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2200/369D-valera-and-fools) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
+| [441D-valera-and-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/441D-valera-and-swaps) |
 | [466E-information-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/466E-information-graph) |
 | [543B-destroying-roads](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/543B-destroying-roads) |
 ## Greatest Common Divisor
@@ -426,6 +429,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [405A-gravity-flip](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/405A-gravity-flip) |
 | [433C-ryoukos-memory-note](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1800/433C-ryoukos-memory-note) |
+| [441D-valera-and-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/441D-valera-and-swaps) |
 | [454A-little-pony-and-crystal-mine](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/800/454A-little-pony-and-crystal-mine) |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [463A-caisa-and-sugar](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1200/463A-caisa-and-sugar) |
@@ -467,6 +471,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [372C-watching-fireworks-is-fun](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/372C-watching-fireworks-is-fun) |
 | [388B-fox-and-minimal-path](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1900/388B-fox-and-minimal-path) |
 | [433C-ryoukos-memory-note](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1800/433C-ryoukos-memory-note) |
+| [441D-valera-and-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/441D-valera-and-swaps) |
 | [460A-vasya-and-socks](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/900/460A-vasya-and-socks) |
 | [479A-expression](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1000/479A-expression) |
 | [483A-counterexample](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/1100/483A-counterexample) |
@@ -644,6 +649,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/2301-match-substring-after-replacement) |
+## string suffix structures
+|  |
+| ------- |
+| [441D-valera-and-swaps](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/codeforces/C%2B%2B/2100/441D-valera-and-swaps) |
 ## strings
 |  |
 | ------- |

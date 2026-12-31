@@ -720,10 +720,10 @@
     }
   },
   "codeforces": {
-    "solved": 59,
+    "solved": 60,
     "easy": 9,
     "medium": 4,
-    "hard": 21,
+    "hard": 22,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -1136,6 +1136,13 @@
         "platformDifficulty": "2100",
         "language": "C++",
         "229D-towers.cpp": "synced",
+        "README.md": "synced"
+      },
+      "441D-valera-and-swaps": {
+        "difficulty": "hard",
+        "platformDifficulty": "2100",
+        "language": "C++",
+        "441D-valera-and-swaps.cpp": "synced",
         "README.md": "synced"
       }
     }
