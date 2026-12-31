@@ -335,6 +335,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/1203-sort-items-by-groups-respecting-dependencies) |
+| [1791-find-center-of-star-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/2076-process-restricted-friend-requests) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [ancestor-nodes-in-dag](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/ancestor-nodes-in-dag) |

@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 43,
-    "easy": 10,
+    "solved": 44,
+    "easy": 11,
     "medium": 22,
     "hard": 11,
     "shas": {
@@ -300,6 +300,13 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "2053-kth-distinct-string-in-an-array.cpp": "synced",
+        "README.md": "synced"
+      },
+      "1791-find-center-of-star-graph": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "1791-find-center-of-star-graph.cpp": "synced",
         "README.md": "synced"
       }
     }
