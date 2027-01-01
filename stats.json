@@ -734,10 +734,10 @@
     }
   },
   "codeforces": {
-    "solved": 60,
+    "solved": 61,
     "easy": 9,
     "medium": 4,
-    "hard": 22,
+    "hard": 23,
     "shas": {
       "486E-lis-of-sequence": {
         "difficulty": "unknown",
@@ -1157,6 +1157,13 @@
         "platformDifficulty": "2100",
         "language": "C++",
         "441D-valera-and-swaps.cpp": "synced",
+        "README.md": "synced"
+      },
+      "559C-gerald-and-giant-chess": {
+        "difficulty": "hard",
+        "platformDifficulty": "2200",
+        "language": "C++",
+        "559C-gerald-and-giant-chess.cpp": "synced",
         "README.md": "synced"
       }
     }
