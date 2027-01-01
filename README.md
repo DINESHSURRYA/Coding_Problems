@@ -303,7 +303,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/3946-maximum-number-of-items-from-sale-i) |
 | [nth-term-of-product-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/nth-term-of-product-sequence) |
-| [split-into-sorted-subsequences](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/split-into-sorted-subsequences) |
 ## Enumeration
 |  |
 | ------- |
@@ -348,7 +347,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | ------- |
 | [longest-cycle-in-special-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/longest-cycle-in-special-graph) |
 | [smallest-subarray-sum-greater-than-x](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/smallest-subarray-sum-greater-than-x) |
-| [split-into-sorted-subsequences](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/split-into-sorted-subsequences) |
 ## Graph Theory
 |  |
 | ------- |
@@ -403,7 +401,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 | [lexicographically-largest-bitonic-sequence](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/lexicographically-largest-bitonic-sequence) |
 | [minimum-deques-to-sort-array](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-deques-to-sort-array) |
 | [minimum-spanning-tree](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/minimum-spanning-tree) |
-| [split-into-sorted-subsequences](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/split-into-sorted-subsequences) |
 ## Hash Function
 |  |
 | ------- |
@@ -577,10 +574,6 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [bipartite-graph](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/bipartite-graph) |
-## Set
-|  |
-| ------- |
-| [split-into-sorted-subsequences](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/gfg/C%2B%2B/Medium/split-into-sorted-subsequences) |
 ## Shortest Path
 |  |
 | ------- |
