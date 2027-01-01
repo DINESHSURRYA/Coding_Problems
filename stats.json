@@ -516,9 +516,9 @@
     }
   },
   "gfg": {
-    "solved": 29,
+    "solved": 30,
     "easy": 0,
-    "medium": 29,
+    "medium": 30,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -722,6 +722,13 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "initial-arrangement-of-cards.cpp": "synced",
+        "README.md": "synced"
+      },
+      "split-into-sorted-subsequences": {
+        "difficulty": "medium",
+        "platformDifficulty": "Medium",
+        "language": "C++",
+        "split-into-sorted-subsequences.cpp": "synced",
         "README.md": "synced"
       }
     }
