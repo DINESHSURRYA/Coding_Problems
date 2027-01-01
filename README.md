@@ -98,6 +98,7 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Hard/3934-smallest-unique-subarray) |
 ## Binary Tree
@@ -444,6 +445,10 @@ A collection of Accepted LeetCode solutions automatically synced with [LeetHub S
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Medium/1201-ugly-number-iii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/DINESHSURRYA/Coding_Problems/tree/main/leetcode/C%2B%2B/Easy/0278-first-bad-version) |
 ## JUSPAY
 |  |
 | ------- |

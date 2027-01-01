@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 44,
-    "easy": 11,
+    "solved": 45,
+    "easy": 12,
     "medium": 22,
     "hard": 11,
     "shas": {
@@ -307,6 +307,13 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "1791-find-center-of-star-graph.cpp": "synced",
+        "README.md": "synced"
+      },
+      "0278-first-bad-version": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "0278-first-bad-version.cpp": "synced",
         "README.md": "synced"
       }
     }
