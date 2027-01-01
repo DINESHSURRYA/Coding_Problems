@@ -319,8 +319,8 @@
     }
   },
   "codechef": {
-    "solved": 27,
-    "easy": 27,
+    "solved": 28,
+    "easy": 28,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -512,13 +512,20 @@
         "language": "42",
         "BATTERYLOW-battery-low.42": "synced",
         "README.md": "synced"
+      },
+      "BOBBANK-bob-at-the-bank": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "BOBBANK-bob-at-the-bank.42": "synced",
+        "README.md": "synced"
       }
     }
   },
   "gfg": {
-    "solved": 30,
+    "solved": 29,
     "easy": 0,
-    "medium": 30,
+    "medium": 29,
     "hard": 0,
     "shas": {
       "repeated-pattern-check": {
@@ -722,13 +729,6 @@
         "platformDifficulty": "Medium",
         "language": "C++",
         "initial-arrangement-of-cards.cpp": "synced",
-        "README.md": "synced"
-      },
-      "split-into-sorted-subsequences": {
-        "difficulty": "medium",
-        "platformDifficulty": "Medium",
-        "language": "C++",
-        "split-into-sorted-subsequences.cpp": "synced",
         "README.md": "synced"
       }
     }
