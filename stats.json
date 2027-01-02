@@ -748,9 +748,9 @@
     }
   },
   "codeforces": {
-    "solved": 61,
+    "solved": 62,
     "easy": 9,
-    "medium": 4,
+    "medium": 5,
     "hard": 23,
     "shas": {
       "486E-lis-of-sequence": {
@@ -1178,6 +1178,13 @@
         "platformDifficulty": "2200",
         "language": "C++",
         "559C-gerald-and-giant-chess.cpp": "synced",
+        "README.md": "synced"
+      },
+      "351A-jeff-and-rounding": {
+        "difficulty": "medium",
+        "platformDifficulty": "1800",
+        "language": "C++",
+        "351A-jeff-and-rounding.cpp": "synced",
         "README.md": "synced"
       }
     }
