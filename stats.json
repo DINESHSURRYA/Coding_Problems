@@ -326,8 +326,8 @@
     }
   },
   "codechef": {
-    "solved": 28,
-    "easy": 28,
+    "solved": 29,
+    "easy": 29,
     "medium": 0,
     "hard": 0,
     "shas": {
@@ -525,6 +525,13 @@
         "platformDifficulty": "0-500",
         "language": "42",
         "BOBBANK-bob-at-the-bank.42": "synced",
+        "README.md": "synced"
+      },
+      "MANGOES-the-mango-truck": {
+        "difficulty": "easy",
+        "platformDifficulty": "0-500",
+        "language": "42",
+        "MANGOES-the-mango-truck.42": "synced",
         "README.md": "synced"
       }
     }
