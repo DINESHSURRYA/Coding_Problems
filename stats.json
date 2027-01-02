@@ -1181,11 +1181,11 @@
         "README.md": "synced"
       },
       "351A-jeff-and-rounding": {
-        "difficulty": "medium",
-        "platformDifficulty": "1800",
-        "language": "C++",
         "351A-jeff-and-rounding.cpp": "synced",
-        "README.md": "synced"
+        "README.md": "synced",
+        "difficulty": "medium",
+        "language": "C++",
+        "platformDifficulty": "1800"
       }
     }
   }
