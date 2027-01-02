@@ -1,7 +1,7 @@
 {
   "leetcode": {
-    "solved": 45,
-    "easy": 12,
+    "solved": 46,
+    "easy": 13,
     "medium": 22,
     "hard": 11,
     "shas": {
@@ -314,6 +314,13 @@
         "platformDifficulty": "Easy",
         "language": "C++",
         "0278-first-bad-version.cpp": "synced",
+        "README.md": "synced"
+      },
+      "1796-second-largest-digit-in-a-string": {
+        "difficulty": "easy",
+        "platformDifficulty": "Easy",
+        "language": "C++",
+        "1796-second-largest-digit-in-a-string.cpp": "synced",
         "README.md": "synced"
       }
     }
